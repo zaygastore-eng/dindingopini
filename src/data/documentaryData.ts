@@ -3,24 +3,25 @@
 export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
   {
     "id": "event-01",
-    "slug": "januari-2026-diplomasi-berjalan-bencana-belum-usai",
+    "slug": "januari-2026-rakyat-kena-bencana-presiden-entah-ke-mana",
     "monthIndex": 1,
     "monthName": "Januari",
     "monthShort": "JAN",
     "year": 2026,
-    "title": "Diplomasi Berjalan, Bencana Belum Usai",
-    "questionMark": "Ketika panggung diplomasi internasional bergerak cepat, seberapa tuntas negara menyelesaikan darurat bencana yang menghantam warganya sendiri?",
-    "location": "Jakarta, Pulau Jawa, Sumatra â€¢ London & Davos",
-    "themeTag": "Diplomasi & Bencana",
-    "shortIntro": "Awal 2026 dibuka oleh kontras antara lawatan strategis Presiden Prabowo Subianto ke Inggris dan World Economic Forum di Davos dengan dominasi banjir, tanggul jebol, dan sisa pemulihan bencana di berbagai wilayah Indonesia.",
+    "title": "Rakyat Kena Bencana, Presiden Entah ke Mana",
+    "questionMark": "Saat warga di tiga provinsi Sumatra masih menata hidup pascabencana, bagaimana seharusnya negara menimbang skala prioritas dan kontribusi diplomasi global?",
+    "location": "Aceh, Sumatra Utara, Sumatra Barat • Davos, Swiss",
+    "themeTag": "Bencana & Diplomasi",
+    "shortIntro": "Saat warga di tiga provinsi Sumatra masih menata hidup pascabencana, langkah diplomasi Presiden di Davos memicu perdebatan soal prioritas negara.",
     "leadNarrative": [
-      "Januari 2026 memperlihatkan dua wajah Indonesia yang berlangsung serempak. Di panggung internasional, Presiden Prabowo Subianto bertolak ke Inggris dan Swiss sejak 18 Januari 2026 untuk pertemuan bilateral dengan Perdana Menteri Keir Starmer dan Raja Charles III, sebelum menyampaikan pidato kunci di World Economic Forum (WEF) Davos pada 19â€“23 Januari 2026 serta menandatangani piagam Board of Peace pada 22 Januari 2026.",
-      "Di saat yang sama, jutaan warga di dalam negeri masih menghadapi puncak bencana hidrometeorologi basah. Badan Nasional Penanggulangan Bencana (BNPB) mencatat ratusan kejadian bencana alam sepanjang awal tahun, didominasi banjir, cuaca ekstrem, dan tanah longsor di Pulau Jawaâ€”termasuk DKI Jakarta, Jawa Barat (tanggul Kali Citarum di Bekasi), Jawa Tengah, dan Jawa Timurâ€”sementara wilayah Sumatra masih memulihkan diri dari dampak banjir bandang akhir 2025.",
-      "Bagi publik, kehadiran aktif Indonesia di forum ekonomi dan perdamaian dunia memunculkan perdebatan proporsionalitas: sejauh mana agenda diplomasi global berjalan beriringan dengan urgensi mitigasi cuaca ekstrem dan pemulihan cepat bagi korban bencana di dalam negeri."
+      "Indonesia membuka 2026 dengan pemulihan banjir dan tanah longsor di Aceh, Sumatra Utara, dan Sumatra Barat yang terjadi sejak akhir November 2025. Pemutakhiran data Badan Nasional Penanggulangan Bencana (BNPB) hingga 12 Januari 2026 mencatat 1.189 korban meninggal. Rinciannya meliputi 550 jiwa di Aceh, 375 jiwa di Sumatra Utara, 231 jiwa di Sumatra Barat, dan 33 jiwa yang masih diidentifikasi.",
+      "Di sektor permukiman, BNPB mendata 49.296 rumah rusak berat dengan target usulan 27.575 unit hunian sementara (huntara). Per pertengahan Januari, sebanyak 4.280 unit huntara sedang dikerjakan. Untuk memulihkan akses darat, BNPB juga memprioritaskan 270 unit jembatan bailey di ketiga provinsi tersebut.",
+      "Di tengah situasi itu, Presiden Prabowo Subianto menandatangani Piagam Board of Peace (BoP) di Davos, Swiss, pada 22 Januari 2026. Badan internasional bentukan Presiden Amerika Serikat Donald Trump ini mengawal stabilisasi dan rekonstruksi Gaza. Prabowo menilai keikutsertaan Indonesia sebagai peluang nyata untuk mendorong perdamaian bagi rakyat Palestina.",
+      "Langkah tersebut menuai kritik dari kelompok masyarakat sipil. Yayasan Lembaga Bantuan Hukum Indonesia (YLBHI) dan Gerakan Rakyat mempersoalkan skala prioritas pemerintah di tengah krisis Sumatra. Mereka juga menyoroti skema kontribusi keanggotaan tetap BoP sebesar 1 miliar dolar AS atau sekitar Rp16 triliun hingga Rp16,7 triliun."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bangunan_hancur_akibat_banjir_di_Sumbar_091225.jpg",
-      "caption": "Dokumentasi resmi BNPB mengenai bangunan yang rusak akibat banjir siklon Senyar di Sumatra Baratâ€”bagian dari rangkaian kerusakan bencana hidrometeorologi yang proses pemulihannya masih berlangsung memasuki awal 2026.",
+      "caption": "Dokumentasi resmi BNPB mengenai bangunan yang rusak akibat banjir di Sumatra Barat—bagian dari rangkaian kerusakan pascabencana di tiga provinsi Sumatra yang pemulihannya masih berlangsung pada Januari 2026.",
       "catalogCode": "ARSIP-2026-01",
       "source": "BNPB via Wikimedia Commons",
       "photographer": "Badan Nasional Penanggulangan Bencana (BNPB)",
@@ -28,72 +29,80 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "9 Desember 2025",
       "license": "Public Domain (Karya Resmi Lembaga Pemerintah Indonesia)",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto ini merupakan dokumentasi resmi BNPB berlisensi domain publik dari Desember 2025 yang menggambarkan skala kerusakan pascabencana Sumatra yang masih menjadi beban pemulihan hingga Januari 2026. Dokumentasi foto pers WEF Davos 2026 tersedia pada tautan resmi Sekretariat Negara."
+      "transparencyNote": "Foto ini merupakan dokumentasi resmi BNPB berlisensi domain publik dari Desember 2025 yang menggambarkan skala kerusakan pascabencana Sumatra yang masih menjadi beban pemulihan hingga Januari 2026."
     },
     "quotes": [
       {
-        "text": "Dalam pidato kuncinya di WEF Davos Januari 2026, Presiden Prabowo Subianto memaparkan visi ekonomi nasional ('Prabowonomics'), komitmen pemberantasan korupsi, serta target pertumbuhan melalui hilirisasi dan program makan bergizi gratis.",
-        "speaker": "Ringkasan Pidato Presiden Prabowo Subianto",
-        "role": "World Economic Forum Annual Meeting, Davos",
+        "text": "Presiden Prabowo Subianto menilai keikutsertaan Indonesia dalam Piagam Board of Peace (BoP) yang ditandatangani di Davos pada 22 Januari 2026 sebagai peluang nyata untuk mendorong perdamaian bagi rakyat Palestina.",
+        "speaker": "Presiden Prabowo Subianto",
+        "role": "Penandatanganan Piagam BoP, Davos",
         "date": "22 Januari 2026",
-        "sourceLabel": "Sekretariat Negara / WEF 2026",
-        "sourceUrl": "https://www.setneg.go.id/",
+        "sourceLabel": "Sekretariat Kabinet RI",
+        "sourceUrl": "https://setkab.go.id/tandatangani-bop-charter-di-davos-presiden-prabowo-peluang-nyata-perdamaian-gaza/",
         "isSummary": true
       },
       {
-        "text": "BMKG bersama BNPB dan BPBD berulang kali mengeluarkan peringatan dini potensi cuaca ekstrem, curah hujan tinggi, angin kencang, serta kerentanan gerakan tanah di zona menengah-tinggi sepanjang Januari 2026.",
-        "speaker": "Peringatan Dini BMKG & BNPB",
-        "role": "Otoritas Meteorologi dan Kebencanaan Nasional",
+        "text": "YLBHI dan Gerakan Rakyat mempersoalkan skala prioritas pemerintah di tengah krisis Sumatra serta menyoroti skema kontribusi keanggotaan tetap BoP sebesar 1 miliar dolar AS atau sekitar Rp16 triliun hingga Rp16,7 triliun.",
+        "speaker": "YLBHI & Gerakan Rakyat",
+        "role": "Sikap Kelompok Masyarakat Sipil",
         "date": "Januari 2026",
-        "sourceLabel": "Portal Resmi Pemprov DKI & KemenPANRB",
-        "sourceUrl": "https://www.jakarta.go.id/",
+        "sourceLabel": "YLBHI",
+        "sourceUrl": "https://ylbhi.or.id/informasi/siaran-pers/pelanggengan-impunitas-terhadap-pelanggaran-ham-dan-genosida-indonesia-dalam-board-of-peace/",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Siaran Pers Kunjungan Kerja Presiden ke Inggris dan Swiss (WEF Davos 2026)",
-        "publisher": "Sekretariat Negara RI",
-        "date": "Januari 2026",
-        "url": "https://www.setneg.go.id/",
+        "title": "Pasca Bencana di Sumatra: BNPB Percepat Hunian, Infrastruktur Vital, dan Operasi Modifikasi Cuaca",
+        "publisher": "BNPB",
+        "date": "13 Januari 2026",
+        "url": "https://www.bnpb.go.id/berita/pasca-bencana-di-sumatra-bnpb-percepat-hunian-infrastruktur-vital-dan-operasi-modifikasi-cuaca",
         "type": "Dokumen Resmi"
       },
       {
-        "title": "Pembaruan Data Kebencanaan dan Banjir Januari 2026",
-        "publisher": "Katadata / BNPB",
-        "date": "Januari 2026",
-        "url": "https://katadata.co.id/",
-        "type": "Laporan Berita"
+        "title": "Tandatangani BoP Charter di Davos, Presiden Prabowo: Peluang Nyata Perdamaian Gaza",
+        "publisher": "Sekretariat Kabinet RI",
+        "date": "22 Januari 2026",
+        "url": "https://setkab.go.id/tandatangani-bop-charter-di-davos-presiden-prabowo-peluang-nyata-perdamaian-gaza/",
+        "type": "Dokumen Resmi"
       },
       {
-        "title": "Peringatan Dini Cuaca Ekstrem dan Mitigasi Banjir",
-        "publisher": "Pemerintah Provinsi DKI Jakarta / BMKG",
+        "title": "Pelanggengan Impunitas terhadap Pelanggaran HAM dan Genosida: Indonesia dalam Board of Peace",
+        "publisher": "YLBHI",
         "date": "Januari 2026",
-        "url": "https://www.jakarta.go.id/",
-        "type": "Dokumen Resmi"
+        "url": "https://ylbhi.or.id/informasi/siaran-pers/pelanggengan-impunitas-terhadap-pelanggaran-ham-dan-genosida-indonesia-dalam-board-of-peace/",
+        "type": "Kajian / Masyarakat Sipil"
+      },
+      {
+        "title": "Gerakan Rakyat Kritik Langkah Indonesia Gabung Board of Peace",
+        "publisher": "Gerakan Rakyat",
+        "date": "30 Januari 2026",
+        "url": "https://gerakanrakyat.org/2026/01/30/gerakan-rakyat-kritik-langkah-indonesia-gabung-board-of-peace-sebut-sebagai-kekeliruan-diplomatik/",
+        "type": "Kajian / Masyarakat Sipil"
       }
     ]
   },
   {
     "id": "event-02",
-    "slug": "februari-2026-ketika-rakyat-terpaksa-bertahan-sendiri",
+    "slug": "februari-2026-jalan-panjang-pemulihan-penyintas-sumatra",
     "monthIndex": 2,
     "monthName": "Februari",
     "monthShort": "FEB",
     "year": 2026,
-    "title": "Ketika Rakyat Terpaksa Bertahan Sendiri",
-    "questionMark": "Ketika akses jalan terputus dan birokrasi bantuan bergerak lambat, berapa lama warga mampu bertahan hanya dengan solidaritas sesama?",
-    "location": "Aceh, Sumatra Utara, Jawa Tengah & Pesisir Nusantara",
-    "themeTag": "Pascabencana & Ketahanan Warga",
-    "shortIntro": "Pada fase transisi darurat ke pemulihan pascabencana Sumatra dan meluasnya banjir serta rob di Februari 2026, puluhan ribu pengungsi menghadapi keterlambatan logistik akibat akses terputus dan birokrasi penyaluran.",
+    "title": "Jalan Panjang Pemulihan Penyintas Sumatra",
+    "questionMark": "Ketika sorotan media mulai surut dan kebutuhan pemulihan mencapai Rp100,2 triliun, seberapa konsisten negara menuntaskan janji rehabilitasi hingga tuntas?",
+    "location": "Aceh, Sumatra Utara & Sumatra Barat",
+    "themeTag": "Pemulihan Pascabencana",
+    "shortIntro": "Sorotan media atas bencana Sumatra mulai surut, sementara pembangunan hunian dan pemulihan ekonomi warga berjalan di bawah tekanan waktu menjelang Ramadan.",
     "leadNarrative": [
-      "Februari 2026 menandai fase transisi yang tidak mudah bagi ribuan keluarga korban banjir bandang dan tanah longsor di wilayah Sumatra, termasuk Aceh dan Tapanuli Tengah. Meski BNPB melaporkan penurunan jumlah pengungsi dibandingkan puncak bencana akhir 2025, puluhan ribu warga masih bertahan di tenda pengungsian, rumah ibadah, atau menumpang secara mandiri di rumah kerabat.",
-      "Pemerintah menyalurkan skema Dana Tunggu Hunian (DTH) dan mempercepat pembangunan hunian sementara (huntara). Namun di lapangan, terputusnya jembatan dan jalan yang tertimbun lumpur membuat distribusi logistik sempat tertahan di sejumlah titik terisolasi, memicu kritik dari warga, mahasiswa, serta anggota DPR yang menuntut pemangkasan hambatan birokrasi bantuan.",
-      "Di waktu bersamaan, BMKG mengeluarkan peringatan dini banjir pesisir (rob) di berbagai kawasan pesisir akibat fase bulan baru, sementara banjir baru kembali melanda wilayah Jawa seperti Semarang, Grobogan, dan Ciamisâ€”memperlihatkan ketergantungan tinggi masyarakat pada upaya swadaya dan relawan kemanusiaan."
+      "Memasuki Februari 2026, berita bencana Sumatra bergeser dari halaman depan media nasional. Di lapangan, penanganan baru memasuki masa transisi dari tanggap darurat menuju pemulihan awal yang dijadwalkan berlangsung hingga Maret 2026.",
+      "Laporan BNPB per 6 Februari 2026 mencatat 5.587 unit huntara telah rampung dan siap dihuni dari total 17.473 unit yang diajukan. Sementara itu, Dana Tunggu Hunian (DTH) sudah tersalur kepada 10.775 kepala keluarga dari 11.505 rekening yang siap. Untuk kebutuhan dasar, distribusi logistik sejak 29 November 2025 hingga 27 Januari 2026 mencapai 1.767,07 ton.",
+      "Kebutuhan warga masih jauh dari selesai. Petani memerlukan pemulihan lahan, pedagang membutuhkan akses modal, dan pelajar menanti ruang kelas yang layak. Pemerintah lalu memfinalisasi rencana induk Percepatan Rehabilitasi dan Rekonstruksi Pascabencana (PRRP) periode 2026 hingga 2028. Total kebutuhannya mencapai Rp100,2 triliun untuk 12.047 kegiatan di lima sektor, termasuk permukiman dan ekonomi.",
+      "Konsistensi penyaluran dana dan kejelasan jadwal pembangunan menjadi ukuran utama fase ini. Gotong royong warga membantu meringankan beban harian, tetapi tanggung jawab pemulihan jangka panjang tetap berada di tangan negara."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Flood_in_Southeast_Aceh_Regency%2C_Sumatra.jpg",
-      "caption": "Dokumentasi resmi BNPB mengenai banjir besar di Kabupaten Aceh Tenggara, Sumatraâ€”bencana yang menyisakan proses pemulihan panjang, pengungsian, dan tantangan akses logistik hingga Februari 2026.",
+      "caption": "Dokumentasi resmi BNPB mengenai banjir besar di Kabupaten Aceh Tenggara, Sumatra—bencana yang menyisakan fase transisi panjang pembangunan huntara dan pemulihan ekonomi penyintas hingga Februari 2026.",
       "catalogCode": "ARSIP-2026-02",
       "source": "BNPB via Wikimedia Commons",
       "photographer": "Badan Nasional Penanggulangan Bencana (BNPB)",
@@ -101,146 +110,148 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "29 November 2025",
       "license": "Public Domain (Karya Resmi BNPB)",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto domain publik resmi BNPB ini diambil pada puncak banjir Aceh Tenggara (29 November 2025) yang dampak pengungsian dan pemulihannya berlanjut pada transisi Februari 2026."
+      "transparencyNote": "Foto domain publik resmi BNPB ini diambil pada puncak banjir Aceh Tenggara (29 November 2025) yang proses transisi pemulihannya berlanjut hingga Februari 2026."
     },
     "quotes": [
       {
-        "text": "Sejumlah anggota DPR dan elemen masyarakat sipil mendesak percepatan pembangunan hunian sementara, relokasi desa yang hilang akibat banjir bandang, serta penghapusan hambatan birokrasi agar logistik tidak tertahan.",
-        "speaker": "Sorotan Legislatif & Masyarakat Sipil",
-        "role": "Rapat Pemantauan Pascabencana Sumatra",
-        "date": "Februari 2026",
-        "sourceLabel": "Liputan Parlemen & Media Nasional",
-        "sourceUrl": "https://www.cnnindonesia.com/",
+        "text": "Per 6 Februari 2026, BNPB mencatat 5.587 unit huntara rampung dari 17.473 unit yang diajukan, Dana Tunggu Hunian tersalur ke 10.775 kepala keluarga, dan distribusi logistik mencapai 1.767,07 ton hingga 27 Januari 2026.",
+        "speaker": "Pembaruan Data BNPB",
+        "role": "Penanganan Darurat & Pemulihan Awal Sumatra",
+        "date": "6 Februari 2026",
+        "sourceLabel": "BNPB",
+        "sourceUrl": "https://bnpb.go.id/index.php/berita/perkembangan-percepatan-penanganan-darurat-dan-pemulihan-bencana-hidrometeorologi-di-sumatra-pada-6-februari-2026",
         "isSummary": true
       },
       {
-        "text": "Pemerintah daerah bersama BNPB menyatakan fokus pada masa transisi dari tanggap darurat menuju pemulihan melalui penyaluran Dana Tunggu Hunian dan pendataan kerusakan infrastruktur dasar.",
-        "speaker": "Otoritas Kebencanaan Nasional & Daerah",
-        "role": "BNPB / Pemerintah Provinsi Aceh",
+        "text": "Pemerintah memfinalisasi rencana induk Percepatan Rehabilitasi dan Rekonstruksi Pascabencana (PRRP) 2026–2028 senilai Rp100,2 triliun untuk 12.047 kegiatan di lima sektor, termasuk permukiman dan ekonomi.",
+        "speaker": "Rencana Induk PRRP 2026–2028",
+        "role": "Pemerintah RI / BNPB",
         "date": "Februari 2026",
-        "sourceLabel": "Portal Resmi Pemerintah Provinsi Aceh",
-        "sourceUrl": "https://www.acehprov.go.id/",
+        "sourceLabel": "BNPB",
+        "sourceUrl": "https://www.bnpb.go.id/berita/pemerintah-finalisasi-rencana-induk-pemulihan-pascabencana-sumatra",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Laporan Transisi Darurat ke Pemulihan Pascabencana Hidrometeorologi",
-        "publisher": "Pemprov Aceh / BNPB",
-        "date": "Februari 2026",
-        "url": "https://www.acehprov.go.id/",
+        "title": "Perkembangan Percepatan Penanganan Darurat dan Pemulihan Bencana Hidrometeorologi di Sumatra Pada 6 Februari 2026",
+        "publisher": "BNPB",
+        "date": "6 Februari 2026",
+        "url": "https://bnpb.go.id/index.php/berita/perkembangan-percepatan-penanganan-darurat-dan-pemulihan-bencana-hidrometeorologi-di-sumatra-pada-6-februari-2026",
         "type": "Dokumen Resmi"
       },
       {
-        "title": "Liputan Penyaluran Dana Tunggu Hunian dan Pengungsi Sumatra",
-        "publisher": "MetroTV News",
-        "date": "Februari 2026",
-        "url": "https://www.metrotvnews.com/",
-        "type": "Laporan Berita"
-      },
-      {
-        "title": "Peringatan Dini Banjir Rob Pesisir Nusantara Pertengahan Februari 2026",
-        "publisher": "iNews / BMKG",
-        "date": "Februari 2026",
-        "url": "https://www.inews.id/",
-        "type": "Laporan Berita"
+        "title": "Pemerintah Finalisasi Rencana Induk Pemulihan Pascabencana Sumatra",
+        "publisher": "BNPB",
+        "date": "2026",
+        "url": "https://www.bnpb.go.id/berita/pemerintah-finalisasi-rencana-induk-pemulihan-pascabencana-sumatra",
+        "type": "Dokumen Resmi"
       }
     ]
   },
   {
     "id": "event-03",
-    "slug": "maret-2026-ketika-suara-kritis-menjadi-ancaman",
+    "slug": "maret-2026-serangan-air-keras-terhadap-aktivis-kontras",
     "monthIndex": 3,
     "monthName": "Maret",
     "monthShort": "MAR",
     "year": 2026,
-    "title": "Ketika Suara Kritis Menjadi Ancaman",
-    "questionMark": "Jika kritik warga, jurnalis, dan pembela HAM terus dibayangi intimidasi dan swasensor, siapa yang menjaga akuntabilitas kekuasaan?",
-    "location": "Jakarta & Berbagai Daerah di Indonesia",
-    "themeTag": "Kebebasan Sipil & Pers",
-    "shortIntro": "Maret 2026 menyoroti penyempitan ruang demokrasi di Indonesia: dari insiden kekerasan dan teror terhadap aktivis muda, polemik kriminalisasi pegiat lingkungan, hingga meningkatnya swasensor di kalangan jurnalis.",
+    "title": "Serangan Air Keras terhadap Aktivis KontraS",
+    "questionMark": "Jika pembela HAM diserang air keras setelah membahas kebijakan publik, seberapa terbuka proses hukum dan perlindungan negara bagi suara kritis?",
+    "location": "Jakarta Pusat",
+    "themeTag": "Kebebasan Sipil & HAM",
+    "shortIntro": "Serangan air keras terhadap Wakil Koordinator KontraS Andrie Yunus memicu kecaman luas dan sorotan terhadap keselamatan pembela HAM.",
     "leadNarrative": [
-      "Sepanjang Maret 2026, perbincangan mengenai mutu demokrasi Indonesia kembali menguat seiring munculnya rentetan laporan intimidasi terhadap pembela hak asasi manusia, aktivis mahasiswa, dan pekerja media. Lembaga riset kebijakan dan organisasi masyarakat sipil memperingatkan bahwa ruang aman bagi suara kritis kian menyempit.",
-      "Insiden penyerangan terhadap aktivis muda pada pertengahan Maret 2026 memicu kecaman luas dan menyoroti persoalan impunitas. Di berbagai daerah konflik agraria dan sumber daya alam, ketegangan antara warga yang mengawal isu lingkungan dan aparat penegak hukum memunculkan perdebatan berulang antara dugaan kriminalisasi kritik versus proses hukum pidana.",
-      "Di sektor media, laporan pemantauan kebebasan pers menunjukkan meningkatnya tekanan struktural, ancaman hukum melalui pasal-pasal multitafsir seperti UU ITE, hingga serangan digital yang mendorong praktik swasensor di ruang redaksi. Situasi ini menempatkan kebebasan berekspresi sebagai salah satu ujian paling krusial di triwulan pertama 2026."
+      "Wakil Koordinator Komisi untuk Orang Hilang dan Korban Tindak Kekerasan (KontraS) Andrie Yunus disiram cairan diduga air keras pada Kamis malam, 12 Maret 2026. Orang tak dikenal menyerangnya di kawasan Jalan Salemba I hingga Talang, Jakarta Pusat, seusai ia merekam siniar di Kantor YLBHI.",
+      "Koordinator Badan Pekerja KontraS Dimas Bagus Arya menyebut Andrie menderita luka serius di wajah, mata, dada, dan kedua tangan sehingga harus dirawat intensif di RSCM. KontraS menilai serangan ini sebagai upaya membungkam pembela HAM. Sebelumnya, Andrie beberapa kali menerima intimidasi seusai aksi penolakan RUU TNI pada Maret 2025.",
+      "Menteri Hak Asasi Manusia Natalius Pigai mengutuk serangan tersebut pada 13 Maret 2026 dan mendesak pengusutan tuntas. Peristiwa ini juga menjadi perhatian Dewan HAM PBB. Pada 18 Maret 2026, Pusat Polisi Militer (Puspom) TNI menahan dan menetapkan empat prajurit TNI sebagai tersangka yang diduga terlibat.",
+      "Komandan Puspom TNI Mayjen Yusri Nuryanto menyatakan perkara akan diproses melalui peradilan militer. Peran para tersangka, motif penyerangan, serta kemungkinan adanya pihak lain yang terlibat masih didalami penyidik. Kasus ini menguji keterbukaan proses hukum sekaligus perlindungan nyata bagi warga yang menyampaikan kritik di ruang publik."
     ],
     "photo": {
       "imageUrl": "/images/maret-2026-andrie-yunus.png",
-      "caption": "Poster solidaritas #KamiBersamaAndrieYunus (Greenpeace / Â© JejakRekam) yang mencuat pada Maret 2026 sebagai simbol dukungan publik bagi aktivis dan pembela HAM di tengah sorotan penyempitan ruang kritik.",
+      "caption": "Poster solidaritas #KamiBersamaAndrieYunus (Greenpeace / © JejakRekam) yang mencuat pada Maret 2026 menyusul serangan air keras terhadap Wakil Koordinator KontraS Andrie Yunus.",
       "catalogCode": "ARSIP-2026-03",
       "source": "Greenpeace Indonesia / JejakRekam",
-      "photographer": "Greenpeace / Â© JejakRekam",
+      "photographer": "Greenpeace / © JejakRekam",
       "originalUrl": "https://share.google/K15NO6cU64doNsZka",
       "date": "Maret 2026",
       "license": "Dokumentasi Kampanye Publik (Diunggah Kontributor)",
       "mediaStatus": "event-2026-open",
       "fitMode": "contain",
-      "transparencyNote": "Materi visual kampanye solidaritas publik #KamiBersamaAndrieYunus (Greenpeace / Â© JejakRekam) yang disediakan untuk edisi Maret 2026 dan ditampilkan dalam format monokrom."
+      "transparencyNote": "Materi visual kampanye solidaritas publik #KamiBersamaAndrieYunus (Greenpeace / © JejakRekam) yang disediakan untuk edisi Maret 2026 dan ditampilkan dalam format monokrom."
     },
     "quotes": [
       {
-        "text": "Lembaga pemantau kebijakan dan HAM menekankan bahwa teror maupun serangan terhadap aktivis dan pembela HAM harus diusut secara transparan agar tidak menciptakan efek gentar (chilling effect) bagi demokrasi.",
-        "speaker": "Catatan Lembaga Masyarakat Sipil & Riset HAM",
-        "role": "Analisis Kebebasan Sipil Maret 2026",
-        "date": "Maret 2026",
-        "sourceLabel": "The Indonesian Institute",
-        "sourceUrl": "https://www.theindonesianinstitute.com/",
+        "text": "Andrie Yunus menderita luka serius di wajah, mata, dada, dan kedua tangan sehingga harus dirawat intensif di RSCM; KontraS menilai serangan ini sebagai upaya membungkam pembela HAM.",
+        "speaker": "Dimas Bagus Arya",
+        "role": "Koordinator Badan Pekerja KontraS",
+        "date": "13 Maret 2026",
+        "sourceLabel": "Tirto.id",
+        "sourceUrl": "https://tirto.id/aktivis-kontras-andrie-yunus-disiram-air-keras-usai-bahas-uu-tni-hsAu",
         "isSummary": true
       },
       {
-        "text": "Dalam berbagai sengketa di wilayah konflik SDA, aparat penegak hukum menegaskan proses hukum berjalan sesuai ketentuan pidana, sementara koalisi masyarakat sipil menilai perlunya mekanisme anti-SLAPP untuk melindungi partisipasi publik.",
-        "speaker": "Ringkasan Perdebatan Hukum & Lingkungan",
-        "role": "Dokumentasi Kasus Agraria & SDA",
-        "date": "Maret 2026",
-        "sourceLabel": "Betahita.id",
-        "sourceUrl": "https://betahita.id/",
+        "text": "Menteri HAM Natalius Pigai mengutuk keras serangan tersebut pada 13 Maret 2026 dan mendesak pengusutan tuntas; pada 18 Maret 2026, Komandan Puspom TNI Mayjen Yusri Nuryanto menyatakan empat prajurit tersangka ditahan dan perkara diproses melalui peradilan militer.",
+        "speaker": "Natalius Pigai & Mayjen Yusri Nuryanto",
+        "role": "Menteri HAM RI & Komandan Puspom TNI",
+        "date": "13 & 18 Maret 2026",
+        "sourceLabel": "BBC News Indonesia",
+        "sourceUrl": "https://www.bbc.com/indonesia/articles/cwy8y0wz0p1o",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Laporan Pemantauan Iklim Kebebasan Pers Indonesia 2026",
-        "publisher": "Kompas.id",
-        "date": "Maret 2026",
-        "url": "https://www.kompas.id/",
+        "title": "Siaran Pers No. SEK.4-HM.01.07-494/III/2026: Menteri HAM Kutuk Keras Penyiraman Air Keras terhadap Aktivis HAM",
+        "publisher": "Kementerian HAM RI",
+        "date": "13 Maret 2026",
+        "url": "https://www.kemenham.go.id/publikasi/menteri-ham-kutuk-keras-penyiraman-air-keras-terhadap-aktivis-ham-minta-polisi-segera-usut-tuntas",
+        "type": "Dokumen Resmi"
+      },
+      {
+        "title": "Aktivis KontraS Andrie Yunus diserang dengan air keras jadi perhatian Dewan HAM PBB",
+        "publisher": "BBC News Indonesia",
+        "date": "13–14 Maret 2026",
+        "url": "https://www.bbc.com/indonesia/articles/cy57zprrx7xo",
         "type": "Laporan Berita"
       },
       {
-        "title": "Analisis Perlindungan Aktivis dan Pembela HAM",
-        "publisher": "The Indonesian Institute",
-        "date": "Maret 2026",
-        "url": "https://www.theindonesianinstitute.com/",
-        "type": "Kajian / Masyarakat Sipil"
+        "title": "TNI tahan empat prajurit tersangka dalam kasus penyiraman air keras aktivis KontraS",
+        "publisher": "BBC News Indonesia",
+        "date": "18 Maret 2026",
+        "url": "https://www.bbc.com/indonesia/articles/cwy8y0wz0p1o",
+        "type": "Laporan Berita"
       },
       {
-        "title": "Dokumentasi Ketegangan Hukum di Wilayah Konflik SDA",
-        "publisher": "Betahita.id",
-        "date": "Maret 2026",
-        "url": "https://betahita.id/",
+        "title": "Aktivis KontraS Andrie Yunus Disiram Air Keras usai Bahas UU TNI",
+        "publisher": "Tirto.id",
+        "date": "13 Maret 2026",
+        "url": "https://tirto.id/aktivis-kontras-andrie-yunus-disiram-air-keras-usai-bahas-uu-tni-hsAu",
         "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-04",
-    "slug": "april-2026-gejolak-dunia-beban-sampai-ke-dalam-negeri",
+    "slug": "april-2026-imbas-perang-di-meja-makan",
     "monthIndex": 4,
     "monthName": "April",
     "monthShort": "APR",
     "year": 2026,
-    "title": "Gejolak Dunia, Beban Sampai ke Dalam Negeri",
-    "questionMark": "Saat konflik Timur Tengah mendorong minyak dunia melampaui USD 117 per barel, sampai kapan APBN dan dompet rumah tangga sanggup menjadi peredam kejut?",
-    "location": "Jakarta â€¢ Dampak Global Timur Tengah & Selat Hormuz",
-    "themeTag": "Energi, Geopolitik & Inflasi",
-    "shortIntro": "Eskalasi konflik di Timur Tengah dan ancaman gangguan jalur Selat Hormuz melambungkan rata-rata ICP April 2026 hingga USD 117,31 per barelâ€”jauh di atas asumsi APBNâ€”memicu penyesuaian BBM nonsubsidi dan tekanan biaya hidup.",
+    "title": "Imbas Perang di Meja Makan",
+    "questionMark": "Ketika konflik Timur Tengah mendorong minyak dunia menembus 117 dolar AS per barel, sejauh mana APBN mampu menahan beban subsidi dan biaya pangan warga?",
+    "location": "Jakarta • Timur Tengah & Selat Hormuz",
+    "themeTag": "Energi & Geopolitik",
+    "shortIntro": "Eskalasi konflik di Timur Tengah dan gangguan Selat Hormuz melambungkan harga minyak dunia serta menekan ketahanan energi nasional.",
     "leadNarrative": [
-      "April 2026 menjadi bukti nyata betapa cepat gejolak geopolitik global merambat ke meja makan masyarakat Indonesia. Memanasnya eskalasi konflik di Timur Tengah yang melibatkan Amerika Serikat, Israel, dan Iran memicu ancaman penutupan jalur energi vital Selat Hormuz dan mengguncang pasokan minyak dunia.",
-      "Berdasarkan catatan Kementerian ESDM, rata-rata harga minyak mentah Indonesia atau Indonesian Crude Price (ICP) pada April 2026 melonjak tajam hingga USD 117,31 per barelâ€”melampaui asumsi awal APBN yang berada di kisaran USD 70 per barel. Pemerintah memilih menahan harga BBM bersubsidi (Pertalite Rp10.000/liter dan Biosolar Rp6.800/liter) guna melindungi daya beli, namun harga BBM nonsubsidi seperti Pertamax Turbo, Dexlite, dan Pertamina Dex mengalami penyesuaian signifikan pada pertengahan April.",
-      "Kombinasi lonjakan energi global dan pelemahan nilai tukar rupiah memunculkan ancaman inflasi impor (imported inflation). Ongkos logistik dan harga kebutuhan pokok merangkak naik, sementara pemerintah dan DPR menghadapi dilema berat akibat membengkaknya kebutuhan anggaran subsidi energi agar defisit fiskal tetap terkendali."
+      "Konflik Amerika Serikat, Israel, dan Iran memicu gejolak di Selat Hormuz pada April 2026. Laporan Kementerian Keuangan mencatat harga minyak mentah Brent melonjak dari kisaran 70 dolar AS hingga menyentuh 118 dolar AS per barel saat jalur itu terganggu. Harga baru mereda seusai kesepakatan gencatan senjata sementara AS dan Iran pada 8 April 2026.",
+      "Kementerian Energi dan Sumber Daya Mineral (ESDM) menetapkan rata-rata harga minyak mentah Indonesia (ICP) April 2026 sebesar 117,31 dolar AS per barel. Angka itu naik 15,05 dolar AS dibandingkan ICP Maret 2026 yang tercatat 102,26 dolar AS per barel.",
+      "Tekanan global ini langsung menguji ketahanan energi domestik. Data Kementerian ESDM dalam laporan APBN KiTa mencatat konsumsi minyak Indonesia sekitar 1,6 juta barel per hari, sedangkan produksi domestik baru 600 ribu barel per hari. Pemerintah menyatakan 20 hingga 25 persen impor minyak mentah berasal dari Timur Tengah, sementara laporan Kementerian Keuangan menyebut 31 persen pasokan minyak Indonesia melintasi Selat Hormuz.",
+      "Pemerintah mengamankan pasokan lewat diversifikasi impor dari Angola, Nigeria, dan Amerika Serikat, serta berjanji menahan harga BBM dan LPG bersubsidi sepanjang 2026. Meski inflasi April terjaga di 2,42 persen, lonjakan minyak di atas 110 dolar AS per barel memicu kekhawatiran atas beban subsidi dan biaya pangan. Di sisi lain, keikutsertaan Indonesia dalam Board of Peace ikut kembali diperdebatkan di tengah dinamika kawasan tersebut."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg/1280px-Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg",
-      "caption": "Arsip kontekstual distribusi energi nasional: truk tangki bahan bakar Pertamina di Pelabuhan Benoa. Pada April 2026, lonjakan ICP hingga USD 117,31/barel memicu penyesuaian tajam harga BBM nonsubsidi dan tekanan subsidi energi.",
+      "caption": "Arsip kontekstual distribusi energi nasional: truk tangki bahan bakar Pertamina di Pelabuhan Benoa. Pada April 2026, lonjakan ICP hingga 117,31 dolar AS per barel menekan ketahanan pasokan dan beban subsidi energi.",
       "catalogCode": "ARSIP-2026-04",
       "source": "Wikimedia Commons",
       "photographer": "CEphoto, Uwe Aranas",
@@ -248,72 +259,80 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "17 Februari 2015",
       "license": "CC BY-SA 3.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY-SA 3.0 ini merupakan dokumentasi arsip kontekstual distribusi BBM nasional (2015), bukan foto liputan langsung April 2026. Data harga minyak April 2026 merujuk langsung pada Kementerian ESDM."
+      "transparencyNote": "Foto berlisensi CC BY-SA 3.0 ini merupakan dokumentasi arsip kontekstual distribusi BBM nasional (2015), bukan foto liputan langsung April 2026. Data ICP April 2026 merujuk pada Kementerian ESDM RI."
     },
     "quotes": [
       {
-        "text": "Kementerian Keuangan menegaskan fungsi APBN sebagai peredam kejut (shock absorber) untuk menjaga stabilitas harga BBM bersubsidi dan melindungi daya beli masyarakat di tengah lonjakan minyak dunia, sembari mewaspadai kesehatan fiskal.",
-        "speaker": "Posisi Resmi Kementerian Keuangan RI",
-        "role": "Kebijakan Fiskal & Subsidi Energi",
+        "text": "Kementerian ESDM menetapkan ICP April 2026 sebesar 117,31 dolar AS per barel (naik 15,05 dolar AS dari Maret); di tengah konsumsi 1,6 juta barel per hari dan produksi 600 ribu barel per hari, sekitar 31 persen pasokan minyak Indonesia melintasi Selat Hormuz.",
+        "speaker": "Data Kementerian ESDM & Kementerian Keuangan RI",
+        "role": "Laporan ICP & APBN KiTa April 2026",
         "date": "April 2026",
-        "sourceLabel": "Kementerian Keuangan RI",
-        "sourceUrl": "https://www.kemenkeu.go.id/",
+        "sourceLabel": "Kementerian ESDM RI",
+        "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/icp-april-2026-naik-ke-usd11731-per-barel-imbas-eskalasi-konflik-di-timur-tengah",
         "isSummary": true
       },
       {
-        "text": "Ekonom INDEF mengingatkan bahwa kombinasi lonjakan energi global dan pelemahan rupiah menciptakan efek domino inflasi impor yang menekan biaya hidup kelas menengah ke bawah.",
-        "speaker": "Analisis Ekonom INDEF",
-        "role": "Institute for Development of Economics and Finance",
-        "date": "April 2026",
-        "sourceLabel": "INDEF",
-        "sourceUrl": "https://indef.or.id/",
+        "text": "Pemerintah mengamankan pasokan lewat diversifikasi impor dari Angola, Nigeria, dan Amerika Serikat serta berjanji menahan harga BBM dan LPG bersubsidi sepanjang 2026 di tengah kekhawatiran beban subsidi dan biaya pangan.",
+        "speaker": "Pernyataan Pemerintah RI",
+        "role": "Ketahanan Energi Nasional",
+        "date": "8 April 2026",
+        "sourceLabel": "Sekretariat Kabinet RI",
+        "sourceUrl": "https://setkab.go.id/pemerintah-jamin-ketahanan-energi-nasional-tetap-aman-di-tengah-gejolak-global/",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Siaran Pers Harga Minyak Mentah Indonesia (ICP) April 2026",
+        "title": "ICP April 2026 Naik ke USD117,31 per Barel, Imbas Eskalasi Konflik di Timur Tengah",
         "publisher": "Kementerian ESDM RI",
-        "date": "April 2026",
-        "url": "https://www.esdm.go.id/",
+        "date": "18 Mei 2026",
+        "url": "https://www.esdm.go.id/id/media-center/arsip-berita/icp-april-2026-naik-ke-usd11731-per-barel-imbas-eskalasi-konflik-di-timur-tengah",
         "type": "Dokumen Resmi"
       },
       {
-        "title": "Laporan Kinerja APBN sebagai Shock Absorber Guncangan Global",
+        "title": "Pemerintah Jamin Ketahanan Energi Nasional Tetap Aman di Tengah Gejolak Global",
+        "publisher": "Sekretariat Kabinet RI",
+        "date": "8 April 2026",
+        "url": "https://setkab.go.id/pemerintah-jamin-ketahanan-energi-nasional-tetap-aman-di-tengah-gejolak-global/",
+        "type": "Dokumen Resmi"
+      },
+      {
+        "title": "Pemerintah Perkuat Diplomasi dan Kemandirian Energi di Tengah Gejolak Geopolitik Global",
+        "publisher": "Ditjen Migas Kementerian ESDM",
+        "date": "22 April 2026",
+        "url": "https://www.migas.esdm.go.id/post/Pemerintah-Perkuat-Diplomasi-dan-Kemandirian-Energi-di-Tengah-Gejolak-Geopolitik-Global",
+        "type": "Dokumen Resmi"
+      },
+      {
+        "title": "Newsletter APBN KiTa Edisi April 2026",
         "publisher": "Kementerian Keuangan RI",
         "date": "April 2026",
-        "url": "https://www.kemenkeu.go.id/",
+        "url": "https://media.kemenkeu.go.id/getmedia/9025c5cd-7131-4fd4-a7b6-e0564983e418/Newsletter_APBN_KITA_April_2026.pdf?ext=.pdf",
         "type": "Dokumen Resmi"
-      },
-      {
-        "title": "Kajian Dampak Geopolitik Timur Tengah terhadap Ekonomi Nasional",
-        "publisher": "INDEF / Universitas Muhammadiyah Surakarta",
-        "date": "April 2026",
-        "url": "https://indef.or.id/",
-        "type": "Kajian / Masyarakat Sipil"
       }
     ]
   },
   {
     "id": "event-05",
-    "slug": "mei-2026-program-besar-prioritas-dipertanyakan",
+    "slug": "mei-2026-sorotan-anggaran-mbg-dan-kopdes-merah-putih",
     "monthIndex": 5,
     "monthName": "Mei",
     "monthShort": "MEI",
     "year": 2026,
-    "title": "Program Besar, Prioritas Dipertanyakan",
-    "questionMark": "Di tengah tekanan fiskal dan efisiensi belanja negara, apakah skala program mercusuar berjalan sepadan dengan daya tahan APBN dan kebutuhan dasar warga?",
-    "location": "Jakarta â€¢ DPR RI, Kemenkeu & Daerah Pelaksana",
-    "themeTag": "APBN, MBG & Danantara",
-    "shortIntro": "Diawali aksi Hari Buruh 1 Mei 2026 di depan Gedung DPR RI, sepanjang Mei diskursus publik memusat pada efisiensi APBN, besarnya realisasi program Makan Bergizi Gratis (MBG), serta peran investasi strategis Danantara.",
+    "title": "Sorotan Anggaran MBG dan Kopdes Merah Putih",
+    "questionMark": "Dengan alokasi Rp335 triliun untuk MBG dan Rp83 triliun untuk KDKMP, bagaimana menjaga daya tahan APBN dan mencegah penyimpangan sejak awal?",
+    "location": "Jakarta • Nasional",
+    "themeTag": "APBN, MBG & KDKMP",
+    "shortIntro": "Alokasi jumbo untuk Makan Bergizi Gratis dan Koperasi Desa Merah Putih memicu perdebatan soal daya tahan APBN dan mutu pengawasan.",
     "leadNarrative": [
-      "Mei 2026 dibuka dengan aksi ribuan buruh dan mahasiswa memperingati Hari Buruh Sedunia (May Day) pada 1 Mei di kawasan Gedung DPR RI, menyuarakan tuntutan upah layak, perlindungan tenaga kerja, dan kritik atas arah kebijakan ekonomi nasional.",
-      "Di ruang debat kebijakan fiskal, perhatian publik dan ekonom tertuju pada skala program prioritas pemerintahan Prabowo-Gibran. Ekspansi program Makan Bergizi Gratis (MBG) oleh Badan Gizi Nasional (BGN) serta konsolidasi aset BUMN melalui Badan Pengelola Investasi Daya Anagata Nusantara (Danantara) memunculkan pertanyaan tajam mengenai keseimbangan fiskal jangka panjang.",
-      "Meskipun pemerintah melaporkan pertumbuhan ekonomi Triwulan I 2026 tetap kuat di angka 5,61% (YoY) dan melakukan penyesuaian efisiensi pada biaya operasional dapur serta rantai pasok MBG, kalangan akademisi dan ekonom mengingatkan agar ambisi program berskala raksasa tidak mengorbankan belanja esensial pendidikan, kesehatan dasar, serta pengawasan ketat untuk mencegah kebocoran anggaran."
+      "Dua program unggulan pemerintahan Prabowo Subianto menjadi pusat perdebatan fiskal pada Mei 2026, yakni Makan Bergizi Gratis (MBG) dan Koperasi Desa/Kelurahan Merah Putih (KDKMP). Dalam APBN 2026 yang disahkan DPR, MBG mendapat alokasi Rp335 triliun untuk target 82,9 juta penerima manfaat, sementara KDKMP dialokasikan Rp83 triliun.",
+      "Data Badan Gizi Nasional (BGN) per 12 Mei 2026 mencatat MBG telah menjangkau 61.991.412 penerima atau 74,8 persen dari target nasional. Di sisi lain, pemerintah mencatat 83.363 unit KDKMP terbentuk hingga akhir April 2026 untuk memperpendek rantai distribusi dan memperluas akses pembiayaan desa.",
+      "Besarnya anggaran tersebut menuai sorotan ekonom dan media asing. Dalam laporan 14 Mei 2026, The Economist menilai kedua program berpotensi membebani APBN. Kelompok sipil di daerah juga mengingatkan risiko penyimpangan serta penyempitan ruang anggaran bagi sekolah, kesehatan, dan pemulihan bencana.",
+      "Menteri Keuangan Purbaya Yudhi Sadewa membantah tudingan bahwa kebijakan fiskal pemerintah tidak terkendali. Pada 18 Mei 2026, ia menyatakan seluruh belanja prioritas telah dihitung cermat dan defisit APBN tetap dijaga di bawah 3 persen PDB. Presiden Prabowo pada 16 Mei 2026 juga mengakui adanya risiko penyimpangan dan berjanji menindak tegas pejabat yang menyalahgunakan kewenangan."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/MBG_Smakenza.jpg",
-      "caption": "Arsip kontekstual pelaksanaan program Makan Bergizi Gratis (MBG) di SMK Negeri 1 Balikpapan (Oktober 2025). Pada Mei 2026, besarnya porsi APBN untuk MBG dan penyesuaian efisiensi operasional menjadi pusat perdebatan publik.",
+      "caption": "Arsip kontekstual pelaksanaan program Makan Bergizi Gratis (MBG) di SMK Negeri 1 Balikpapan (Oktober 2025). Pada Mei 2026, alokasi Rp335 triliun untuk MBG dan Rp83 triliun untuk KDKMP menjadi pusat perdebatan daya tahan APBN.",
       "catalogCode": "ARSIP-2026-05",
       "source": "Wikimedia Commons",
       "photographer": "Pattynotheme",
@@ -321,72 +340,80 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "14 Oktober 2025",
       "license": "CC BY 4.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY 4.0 ini merupakan dokumentasi asli pelaksanaan MBG pada Oktober 2025 yang digunakan sebagai konteks visual perdebatan prioritas anggaran MBG pada Mei 2026."
+      "transparencyNote": "Foto berlisensi CC BY 4.0 ini merupakan dokumentasi asli pelaksanaan MBG pada Oktober 2025 yang digunakan sebagai konteks visual perdebatan prioritas anggaran MBG dan KDKMP pada Mei 2026."
     },
     "quotes": [
       {
-        "text": "Badan Gizi Nasional menekankan penyesuaian efisiensi pada biaya operasional dapur dan tata kelola kemitraan dilakukan agar penggunaan APBN lebih tepat sasaran tanpa mengurangi standar gizi penerima manfaat.",
-        "speaker": "Keterangan Resmi Badan Gizi Nasional (BGN)",
-        "role": "Pengelola Program Makan Bergizi Gratis",
-        "date": "Mei 2026",
-        "sourceLabel": "Badan Gizi Nasional",
-        "sourceUrl": "https://www.bgn.go.id/",
+        "text": "Menteri Keuangan Purbaya Yudhi Sadewa membantah tudingan kebijakan fiskal tidak terkendali, menegaskan seluruh belanja prioritas termasuk MBG dan KDKMP telah dihitung cermat dan defisit APBN tetap dijaga di bawah 3 persen PDB.",
+        "speaker": "Purbaya Yudhi Sadewa",
+        "role": "Menteri Keuangan Republik Indonesia",
+        "date": "18 Mei 2026",
+        "sourceLabel": "Tempo.co",
+        "sourceUrl": "https://www.tempo.co/politik/respons-purbaya-soal-mbg-dan-kopdes-disebut-membebani-apbn-2136538",
         "isSummary": true
       },
       {
-        "text": "Kalangan akademisi dan ekonom menyoroti bahwa program investasi SDM seperti MBG dan instrumen modal Danantara hanya akan menjadi katalis kemajuan jika dibarengi transparansi penuh, pengawasan audit ketat, dan disiplin batas defisit APBN.",
-        "speaker": "Catatan Ekonom & Akademisi",
-        "role": "Diskursus Fiskal Pertengahan 2026",
-        "date": "Mei 2026",
-        "sourceLabel": "UI & INDEF",
-        "sourceUrl": "https://indef.or.id/",
+        "text": "The Economist dan kelompok sipil di daerah menyoroti potensi beban APBN, risiko penyimpangan, serta penyempitan ruang anggaran sekolah, kesehatan, dan pemulihan bencana; Presiden Prabowo mengakui adanya risiko penyimpangan dan berjanji menindak tegas penyalahgunaan kewenangan.",
+        "speaker": "Presiden Prabowo Subianto & Sorotan Publik",
+        "role": "Diskursus Fiskal MBG & KDKMP",
+        "date": "14–16 Mei 2026",
+        "sourceLabel": "Sekretariat Negara RI",
+        "sourceUrl": "https://www.setneg.go.id/baca/index/presiden_prabowo_mbg_dan_koperasi_desa_kelurahan_merah_putih_bangkitkan_ekonomi_rakyat",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Laporan APBN Kita dan Kinerja Fiskal Pertengahan 2026",
-        "publisher": "Kementerian Keuangan RI",
-        "date": "Mei 2026",
-        "url": "https://www.kemenkeu.go.id/",
+        "title": "APBN 2026: Belanja Prioritas Mewujudkan Kedaulatan Pangan, Energi, dan Ekonomi",
+        "publisher": "Direktorat Jenderal Anggaran Kemenkeu",
+        "date": "2026",
+        "url": "https://anggaran.kemenkeu.go.id/in/post/apbn-2026:-belanja-prioritas-mewujudkan-kedaulatan-pangan,-energi,-dan-ekonomi",
         "type": "Dokumen Resmi"
       },
       {
-        "title": "Informasi Kebijakan Efisiensi Operasional Dapur SPPG",
-        "publisher": "Badan Gizi Nasional (BGN)",
-        "date": "Mei 2026",
-        "url": "https://www.bgn.go.id/",
-        "type": "Dokumen Resmi"
+        "title": "Respons Purbaya soal MBG dan Kopdes Disebut Membebani APBN",
+        "publisher": "Tempo.co",
+        "date": "18 Mei 2026",
+        "url": "https://www.tempo.co/politik/respons-purbaya-soal-mbg-dan-kopdes-disebut-membebani-apbn-2136538",
+        "type": "Laporan Berita"
       },
       {
-        "title": "Kajian Dampak Fiskal dan Multiplier Effect Danantara & MBG",
-        "publisher": "INDEF",
-        "date": "Mei 2026",
-        "url": "https://indef.or.id/",
-        "type": "Kajian / Masyarakat Sipil"
+        "title": "Purbaya Pasang Badan, Kritik MBG dan Kopdes Dibalas Menohok",
+        "publisher": "Warta Ekonomi",
+        "date": "18 Mei 2026",
+        "url": "https://wartaekonomi.co.id/read612027/mbg-dan-kopdes-disebut-bebani-negara-purbaya-semua-sudah-kita-hitung",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Presiden Prabowo: MBG dan Koperasi Desa/Kelurahan Merah Putih Bangkitkan Ekonomi Rakyat",
+        "publisher": "Sekretariat Negara RI",
+        "date": "16 Mei 2026",
+        "url": "https://www.setneg.go.id/baca/index/presiden_prabowo_mbg_dan_koperasi_desa_kelurahan_merah_putih_bangkitkan_ekonomi_rakyat",
+        "type": "Dokumen Resmi"
       }
     ]
   },
   {
     "id": "event-06",
-    "slug": "juni-2026-ketika-kesabaran-rakyat-akhirnya-pecah",
+    "slug": "juni-2026-kasus-korupsi-mbg-dan-gelombang-demo-mahasiswa",
     "monthIndex": 6,
     "monthName": "Juni",
     "monthShort": "JUN",
     "year": 2026,
-    "title": "Ketika Kesabaran Rakyat Akhirnya Pecah",
-    "questionMark": "Ketika protes mahasiswa dan warga meledak serentak di berbagai kota pada Juni 2026, pesan mendasar apa yang sedang disuarakan dari jalanan?",
-    "location": "Jakarta, Semarang, Bandung, Palembang, Surabaya & Kota Lain",
-    "themeTag": "Demonstrasi & Tuntutan Publik",
-    "shortIntro": "Akumulasi tekanan pelemahan rupiah, lonjakan BBM nonsubsidi pada 10 Juni, dan kritik tata kelola anggaran memicu gelombang demonstrasi besar mahasiswa bertajuk 'Reformasi Jilid 2' di Jakarta dan berbagai daerah sepanjang Juni 2026.",
+    "title": "Kasus Korupsi MBG dan Gelombang Demo Mahasiswa",
+    "questionMark": "Ketika dugaan korupsi tata kelola MBG terkuak bersamaan dengan gelombang demo mahasiswa, sejauh mana pengawasan program unggulan mampu menjawab tuntutan publik?",
+    "location": "Jakarta, Yogyakarta, Bandung, Semarang, Surabaya, Makassar & Bali",
+    "themeTag": "Korupsi MBG & Demo Mahasiswa",
+    "shortIntro": "Penetapan tiga mantan pimpinan BGN sebagai tersangka korupsi beriringan dengan demonstrasi mahasiswa di sejumlah kota besar.",
     "leadNarrative": [
-      "Juni 2026 menjadi titik didih keresahan publik pada paruh pertama tahun. Diawali aksi BEM SI Jawa Tengah di depan Kantor Perwakilan Bank Indonesia di Semarang pada 5 Juni 2026 dengan spanduk 'RIP Rupiah Sekarat' dan ultimatum 18 hari, ketegangan meluas cepat setelah kenaikan tajam harga BBM nonsubsidi diumumkan pada 10 Juni 2026.",
-      "Puncaknya, pada 12 Juni 2026, demonstrasi berskala nasional yang dimotori BEM UI dan aliansi mahasiswa digelar di Jakarta (kawasan Bundaran HI, Patung Kuda, hingga DPR/MPR) dengan gaung 'Reformasi Jilid 2'. Aksi serupa bergulir ke Bandung, Solo, Palembang (Sumatra Selatan), Surabaya, hingga Bengkulu pada 11â€“17 Juni dan akhir bulan, sebagian diwarnai gesekan dan penangkapan peserta aksi.",
-      "Lima tuntutan pokok yang diusung demonstran mencakup penghentian pemborosan APBN, penurunan harga kebutuhan pokok dan BBM, penghentian program MBG serta proyek Koperasi Desa Merah Putih yang dinilai salah alokasi, penghentian militerisme di ranah sipil, serta desakan langkah korektif nyata dari Presiden Prabowo Subianto. Di sisi lain, Kapolri Jenderal Listyo Sigit Prabowo mengimbau agar penyampaian aspirasi berlangsung tertib dan konstruktif."
+      "Awal Juni 2026 dibuka dengan guncangan di lembaga pengelola MBG. Presiden mencopot pimpinan Badan Gizi Nasional (BGN) pada 2 Juni. Sehari kemudian, Kejaksaan Agung menetapkan mantan Kepala BGN Dadan Hindayana serta dua mantan wakilnya, Sony Sonjaya dan Lodewyk Pusung, sebagai tersangka dugaan korupsi tata kelola MBG 2025 hingga 2026.",
+      "Direktur Penyidikan Jampidsus Kejagung Syarief Sulaeman Nahdi pada 3 dan 4 Juni menjelaskan ketiga tersangka diduga mengatur verifikasi portal mitra BGN. Langkah itu meloloskan yayasan terafiliasi sebagai mitra Satuan Pelayanan Pemenuhan Gizi (SPPG) yang menerima insentif sekitar Rp6 juta per hari, dengan nilai total miliaran rupiah per hari. Penyidik juga menelusuri dugaan mark-up pengadaan barang dan jasa, termasuk motor listrik. Ketiganya ditahan dan disangka melanggar Pasal 603 dan 604 juncto Pasal 20 UU Nomor 1 Tahun 2023 tentang KUHP, dengan asas praduga tak bersalah tetap berlaku.",
+      "Pada pekan kedua hingga ketiga Juni, gelombang demonstrasi mahasiswa meluas di Jakarta, Yogyakarta, Bandung, Semarang, Surabaya, Makassar, dan Bali. Di Semarang, sekitar 1.000 mahasiswa dan elemen masyarakat turun ke jalan. Massa di berbagai kota menuntut stabilisasi rupiah yang sempat menembus Rp18.039 per dolar AS pada 4 Juni, penurunan harga BBM nonsubsidi, evaluasi atau penghentian MBG dan KDKMP, serta pencabutan UU Polri.",
+      "Wakil Presiden Gibran Rakabuming Raka menemui perwakilan mahasiswa Jakarta pada 15 Juni 2026. Sebaliknya, Presiden Prabowo pada akhir Juni melontarkan ultimatum kepada pihak yang ia sebut mendanai sebagian aksi. Peristiwa bulan ini menyoroti tajamnya jarak antara target program unggulan dan pengawasan di lapangan."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/15_June_2026_student_protest_in_Southern_Sumatra.jpg/1280px-15_June_2026_student_protest_in_Southern_Sumatra.jpg",
-      "caption": "Dokumentasi langsung gelombang unjuk rasa mahasiswa pada 15 Juni 2026 di depan Gedung DPRD Sumatera Selatan, bagian dari rangkaian protes nasional Juni 2026.",
+      "caption": "Dokumentasi langsung gelombang unjuk rasa mahasiswa pada 15 Juni 2026 di depan Gedung DPRD Sumatera Selatan, bagian dari rangkaian demonstrasi mahasiswa di berbagai kota pada Juni 2026.",
       "catalogCode": "ARSIP-2026-06",
       "source": "Dokumentasi Polda Sumsel via Wikimedia Commons",
       "photographer": "Kepolisian Daerah Sumatera Selatan (Polda Sumsel)",
@@ -398,68 +425,83 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     },
     "quotes": [
       {
-        "text": "Aliansi mahasiswa dalam aksi 12 Juni 2026 membawa lima tuntutan utama: menghentikan pemborosan APBN, menurunkan harga kebutuhan pokok dan BBM, mengevaluasi/menghentikan MBG dan Koperasi Desa Merah Putih, menolak militerisme di ranah sipil, serta mendesak langkah korektif nyata atas memburuknya kondisi ekonomi.",
-        "speaker": "Ringkasan 5 Tuntutan Aliansi Mahasiswa (BEM UI / BEM SI)",
-        "role": "Aksi Juni 2026",
-        "date": "12 Juni 2026",
-        "sourceLabel": "Hukumonline",
-        "sourceUrl": "https://www.hukumonline.com/",
+        "text": "Ketiga mantan pimpinan BGN diduga mengatur verifikasi portal mitra yang meloloskan yayasan terafiliasi sebagai mitra SPPG penerima insentif sekitar Rp6 juta per hari, serta dugaan mark-up pengadaan barang dan jasa termasuk motor listrik.",
+        "speaker": "Syarief Sulaeman Nahdi",
+        "role": "Direktur Penyidikan Jampidsus Kejaksaan Agung",
+        "date": "3–4 Juni 2026",
+        "sourceLabel": "Kompas.com",
+        "sourceUrl": "https://nasional.kompas.com/read/2026/06/04/18261001/kejagung-ungkap-insentif-rp-6-juta-per-hari-diduga-dimanfaatkan-dadan-cs",
         "isSummary": true
       },
       {
-        "text": "Kapolri Jenderal Listyo Sigit Prabowo menyampaikan imbauan agar rencana aksi unjuk rasa yang mengangkat narasi Reformasi Jilid II disampaikan secara konstruktif, terukur, dan menjaga ketertiban umum.",
-        "speaker": "Jenderal Listyo Sigit Prabowo",
-        "role": "Kepala Kepolisian Negara Republik Indonesia",
-        "date": "10 Juni 2026",
-        "sourceLabel": "Tirto.id",
-        "sourceUrl": "https://tirto.id/",
+        "text": "Massa mahasiswa di berbagai kota menuntut stabilisasi rupiah, penurunan harga BBM nonsubsidi, evaluasi atau penghentian MBG dan KDKMP, serta pencabutan UU Polri; Wapres Gibran menemui perwakilan mahasiswa Jakarta pada 15 Juni, sementara Presiden Prabowo melontarkan ultimatum pada akhir Juni.",
+        "speaker": "Tuntutan Aksi Mahasiswa & Respons Pemerintah",
+        "role": "Gelombang Demo Juni 2026",
+        "date": "12–30 Juni 2026",
+        "sourceLabel": "BBC News Indonesia",
+        "sourceUrl": "https://www.bbc.com/indonesia/articles/c7vyzd847pro",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Liputan Aksi Mahasiswa 5 Juni 2026 di Semarang",
-        "publisher": "Kompas.id",
-        "date": "5 Juni 2026",
-        "url": "https://www.kompas.id/",
+        "title": "Eks Kepala BGN Dadan Hindayana Jadi Tersangka Korupsi MBG",
+        "publisher": "Kompas.com",
+        "date": "3 Juni 2026",
+        "url": "https://www.kompas.com/tren/read/2026/06/03/183000865/eks-kepala-bgn-dadan-hindayana-jadi-tersangka-korupsi-mbg-punya-harta-rp-9",
         "type": "Laporan Berita"
       },
       {
-        "title": "Dokumentasi Lima Tuntutan Demonstrasi Juni 2026",
-        "publisher": "Hukumonline",
-        "date": "Juni 2026",
-        "url": "https://www.hukumonline.com/",
+        "title": "Kejagung Ungkap Insentif Rp 6 Juta Per Hari Diduga Dimanfaatkan Dadan Cs dalam Korupsi MBG",
+        "publisher": "Kompas.com",
+        "date": "4 Juni 2026",
+        "url": "https://nasional.kompas.com/read/2026/06/04/18261001/kejagung-ungkap-insentif-rp-6-juta-per-hari-diduga-dimanfaatkan-dadan-cs",
         "type": "Laporan Berita"
       },
       {
-        "title": "Arsip Foto Dokumentasi Aksi 15 Juni 2026 di DPRD Sumsel",
-        "publisher": "Wikimedia Commons / Polda Sumsel",
+        "title": "Demo mahasiswa di Jakarta, Yogyakarta, dan kota-kota lain",
+        "publisher": "BBC News Indonesia",
+        "date": "12–13 Juni 2026",
+        "url": "https://www.bbc.com/indonesia/articles/c0myv4eevego.lite",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Demonstrasi mahasiswa di Jakarta, Bandung, dan kota-kota lain, perwakilan mahasiswa Jakarta ditemui Wapres Gibran",
+        "publisher": "BBC News Indonesia",
         "date": "15 Juni 2026",
-        "url": "https://commons.wikimedia.org/wiki/File:15_June_2026_student_protest_in_Southern_Sumatra.jpg",
-        "type": "Arsip Media"
+        "url": "https://www.bbc.com/indonesia/articles/c7vyzd847pro",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Ribuan Mahasiswa Demo Kantor Gubernur Jateng, Desak Turunkan Harga BBM hingga Evaluasi MBG",
+        "publisher": "Kompas.com",
+        "date": "15 Juni 2026",
+        "url": "https://regional.kompas.com/read/2026/06/15/200057978/ribuan-mahasiswa-demo-kantor-gubernur-jateng-desak-turunkan-harga-bbm",
+        "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-07",
-    "slug": "juli-2026-janji-gizi-ancaman-di-meja-makan",
+    "slug": "juli-2026-keracunan-blora-dan-ujian-keamanan-dapur-mbg",
     "monthIndex": 7,
     "monthName": "Juli",
     "monthShort": "JUL",
     "year": 2026,
-    "title": "Janji Gizi, Ancaman di Meja Makan",
-    "questionMark": "Bagaimana sebuah program pemenuhan gizi anak justru berulang kali menyisakan kasus keracunan, dan di mana titik putus pengawasannya?",
-    "location": "Sekolah-Sekolah Penerima Manfaat di Berbagai Provinsi",
-    "themeTag": "Kesehatan Publik & Program MBG",
-    "shortIntro": "Memasuki paruh kedua 2026, gelombang kasus keracunan makanan pada penerima manfaat program Makan Bergizi Gratis (MBG) memicu desakan audit total dapur, rantai pasok, dan kepatuhan SOP Satuan Pelayanan Pemenuhan Gizi (SPPG).",
+    "title": "Keracunan Blora dan Ujian Keamanan Dapur MBG",
+    "questionMark": "Setelah temuan E. coli pada makanan dan air di dapur MBG Blora, standar audit sanitasi apa yang menjamin keselamatan siswa penerima manfaat?",
+    "location": "Blora & Solo, Jawa Tengah",
+    "themeTag": "Keamanan Pangan MBG",
+    "shortIntro": "Kasus keracunan siswa di Blora mengungkap celah sanitasi dan pengawasan keamanan pangan di dapur penyedia Makan Bergizi Gratis.",
     "leadNarrative": [
-      "Program Makan Bergizi Gratis (MBG) dirancang sebagai investasi jangka panjang bagi kesehatan dan kualitas sumber daya manusia anak Indonesia. Namun memasuki Juli hingga September 2026, perhatian publik bergeser tajam ke persoalan keselamatan pangan menyusul berulangnya insiden keracunan massal di sejumlah sekolah penerima manfaat.",
-      "Pemantauan organisasi masyarakat sipil seperti Indonesia Corruption Watch (ICW), Jaringan Pemantau Pendidikan Indonesia (JPPI), serta ELSAM menyoroti besarnya dampak kasus ini. ICW mencatat sekitar 1.742 korban keracunan hanya pada rentang Juliâ€“September 2026, sementara catatan akumulatif nasional sejak awal program disebut melampaui puluhan ribu anak.",
-      "Sorotan tajam mengarah pada kualitas bahan baku, higienitas dapur umum, jeda waktu antara memasak dan konsumsi, serta pengawasan Satuan Pelayanan Pemenuhan Gizi (SPPG). Merespons kritik publik, Kepala Badan Gizi Nasional (BGN) Sudaryono menyatakan pengetatan inspeksi mendadak, evaluasi menyeluruh rantai distribusi, dan perbaikan kepatuhan SOP di daerah."
+      "Seusai perkara tata kelola anggaran, program Makan Bergizi Gratis menghadapi ujian mutu pangan pada Juli 2026. Pada Senin, 20 Juli 2026, sebanyak 19 dari 141 siswa SDN Sendangrejo, Kecamatan Ngawen, Kabupaten Blora, Jawa Tengah, mengalami mual, sakit perut, dan muntah seusai menyantap menu MBG.",
+      "Para korban meliputi 3 siswa kelas III, 7 siswa kelas IV, 8 siswa kelas V, dan 1 siswa kelas VI yang segera ditangani di IGD Puskesmas Ngawen. Sehari kemudian, Bupati Blora Arief Rohman memastikan seluruh siswa sudah pulang dalam kondisi membaik. Dapur penyedia, yakni SPPG Bogowanti yang dikelola Yayasan Mitra Cendikia Waskita, dihentikan sementara.",
+      "Awalnya, pihak sekolah dan pengelola dapur menduga keluhan dipicu susu UHT kemasan sehingga seluruh menu bagi 2.341 penerima manfaat langsung ditarik. Namun, hasil laboratorium yang diumumkan Kepala Dinas Kesehatan Daerah Blora sekaligus Sekretaris Satgas MBG Edi Widayat pada 11 Agustus 2026 berkata lain. Bakteri Escherichia coli (E. coli) ditemukan pada tumis kacang wortel putren, telur bumbu kuning, serta air untuk mencuci dan mengolah makanan.",
+      "Insiden Blora menambah daftar kasus di daerah lain, seperti temuan E. coli pada dugaan keracunan 108 siswa SD Al Abidin Solo. Rangkaian peristiwa ini menegaskan bahwa audit kebersihan air, bahan baku, dan suhu distribusi harus berjalan ketat sebelum makanan sampai ke sekolah."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ompreng_Makan_Bergizi_Gratis.jpg/1280px-Ompreng_Makan_Bergizi_Gratis.jpg",
-      "caption": "Arsip kontekstual wadah makanan (ompreng) program Makan Bergizi Gratis di salah satu SMP di Kota Yogyakarta (September 2025). Pada triwulan ketiga 2026, keamanan pangan dan higienitas rantai distribusi MBG menjadi sorotan utama nasional.",
+      "caption": "Arsip kontekstual wadah makanan (ompreng) program Makan Bergizi Gratis di sekolah (September 2025). Pada Juli 2026, kasus keracunan siswa SDN Sendangrejo Blora membuka celah sanitasi air dan dapur penyedia MBG.",
       "catalogCode": "ARSIP-2026-07",
       "source": "Wikimedia Commons",
       "photographer": "Meniirtjakarintan",
@@ -467,72 +509,73 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "8 September 2025",
       "license": "CC BY-SA 4.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY-SA 4.0 ini merupakan dokumentasi asli ompreng MBG (September 2025) yang dipakai sebagai konteks visual liputan evaluasi keamanan pangan MBG pada Juliâ€“September 2026."
+      "transparencyNote": "Foto berlisensi CC BY-SA 4.0 ini merupakan dokumentasi asli ompreng MBG (September 2025) yang dipakai sebagai konteks visual liputan keamanan pangan MBG pada Juli 2026."
     },
     "quotes": [
       {
-        "text": "Indonesia Corruption Watch (ICW), JPPI, dan ELSAM mendesak evaluasi menyeluruh terhadap tata kelola dapur, rantai pasok bahan makanan, serta kepatuhan SOP SPPG guna menjamin keselamatan dan hak anak.",
-        "speaker": "Koalisi Pemantau Pendidikan & Masyarakat Sipil (ICW, JPPI, ELSAM)",
-        "role": "Pemantauan Program MBG Triwulan III 2026",
-        "date": "Juliâ€“September 2026",
-        "sourceLabel": "ELSAM & IDN Times",
-        "sourceUrl": "https://elsam.or.id/",
+        "text": "Hasil laboratorium menemukan bakteri Escherichia coli (E. coli) pada tumis kacang wortel putren, telur bumbu kuning, serta air untuk mencuci dan mengolah makanan di dapur SPPG Bogowanti.",
+        "speaker": "Edi Widayat",
+        "role": "Kepala Dinkes Daerah Blora / Sekretaris Satgas MBG",
+        "date": "11 Agustus 2026",
+        "sourceLabel": "Kompas.com",
+        "sourceUrl": "https://regional.kompas.com/read/2026/08/11/195114978/keracunan-mbg-di-blora-hasil-lab-temukan-e-coli-pada-makanan-dan-air",
         "isSummary": true
       },
       {
-        "text": "Kepala Badan Gizi Nasional Sudaryono menyatakan pengawasan diperketat melalui inspeksi mendadak serta evaluasi menyeluruh sistem distribusi dan operasional dapur di berbagai daerah.",
-        "speaker": "Sudaryono",
-        "role": "Kepala Badan Gizi Nasional (BGN)",
-        "date": "Triwulan III 2026",
-        "sourceLabel": "Detikcom",
-        "sourceUrl": "https://www.detik.com/",
+        "text": "Bupati Blora Arief Rohman memastikan ke-19 siswa SDN Sendangrejo yang ditangani di IGD Puskesmas Ngawen telah pulang dalam kondisi membaik, sementara operasional dapur SPPG Bogowanti dihentikan sementara.",
+        "speaker": "Arief Rohman",
+        "role": "Bupati Blora",
+        "date": "21 Juli 2026",
+        "sourceLabel": "Tempo.co",
+        "sourceUrl": "https://www.tempo.co/politik/19-siswa-sdn-sendangrejo-blora-keracunan-mbg-2277262",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Pemantauan Kasus Keracunan Program MBG Triwulan III 2026",
-        "publisher": "IDN Times / ICW",
-        "date": "2026",
-        "url": "https://www.idntimes.com/",
+        "title": "Keracunan MBG di Blora, Hasil Lab Temukan E Coli pada Makanan dan Air",
+        "publisher": "Kompas.com",
+        "date": "11 Agustus 2026",
+        "url": "https://regional.kompas.com/read/2026/08/11/195114978/keracunan-mbg-di-blora-hasil-lab-temukan-e-coli-pada-makanan-dan-air",
         "type": "Laporan Berita"
       },
       {
-        "title": "Tinjauan Aspek Hukum dan Perlindungan Penerima Manfaat MBG",
-        "publisher": "Hukumonline",
-        "date": "2026",
-        "url": "https://www.hukumonline.com/",
+        "title": "19 Murid SD di Blora Mual-Muntah, Diduga Keracunan Usai Minum Susu MBG",
+        "publisher": "Detik.com",
+        "date": "20 Juli 2026",
+        "url": "https://www.detik.com/jateng/berita/d-8581804/19-murid-sd-di-blora-mual-muntah-diduga-keracunan-usai-minum-susu-mbg",
         "type": "Laporan Berita"
       },
       {
-        "title": "Rekomendasi Perbaikan Tata Kelola Keamanan Pangan MBG",
-        "publisher": "ELSAM",
-        "date": "2026",
-        "url": "https://elsam.or.id/",
-        "type": "Kajian / Masyarakat Sipil"
+        "title": "19 Siswa SDN Sendangrejo Blora Keracunan MBG",
+        "publisher": "Tempo.co",
+        "date": "21 Juli 2026",
+        "url": "https://www.tempo.co/politik/19-siswa-sdn-sendangrejo-blora-keracunan-mbg-2277262",
+        "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-08",
-    "slug": "agustus-2026-hutan-terbakar-kehidupan-ikut-terancam",
+    "slug": "agustus-2026-kalimantan-dikepung-asap",
     "monthIndex": 8,
     "monthName": "Agustus",
     "monthShort": "AGU",
     "year": 2026,
-    "title": "Hutan Terbakar, Kehidupan Ikut Terancam",
-    "questionMark": "Saat hampir 900 ribu hektare lahan mulai terbakar pada puncak kemarau Agustus 2026, mengapa pencegahan di lahan gambut kembali kecolongan?",
-    "location": "Kalimantan Barat, Kalimantan Tengah, Kalimantan Timur & Sumatra",
-    "themeTag": "Krisis Ekologi & Karhutla",
-    "shortIntro": "Kemarau panjang yang diperparah anomali iklim El Nino memicu lonjakan drastis titik panas di Kalimantan dan Sumatra sepanjang Agustus 2026â€”membakar hampir 900.000 hektare lahan dan menyelimuti permukiman dengan kabut asap berbahaya.",
+    "title": "Kalimantan Dikepung Asap",
+    "questionMark": "Saat kabut asap Kalimantan menurunkan kualitas udara ke level berbahaya hingga indeks 564, mengapa pencegahan di lahan gambut terus berulang setiap kemarau?",
+    "location": "Kalimantan Barat, Tengah, Selatan & Timur",
+    "themeTag": "Karhutla Kalimantan",
+    "shortIntro": "Kebakaran hutan dan lahan di lima provinsi Kalimantan menurunkan kualitas udara ke level berbahaya serta mengancam warga dan ekosistem gambut.",
     "leadNarrative": [
-      "Agustus 2026 menandai eskalasi serius kebakaran hutan dan lahan (karhutla) di Indonesia. Musim kemarau ekstrem yang diperkuat anomali iklim El Nino membuat lahan gambut dan tutupan hutan di Kalimantan serta Sumatra menjadi sangat mudah terbakar, dengan sebaran titik panas (hotspot) meningkat tajam dari pekan ke pekan.",
-      "Data pemantauan awal menunjukkan akumulasi luas lahan terbakar pada periode Agustus telah mendekati kisaran 900.000 hektare, dengan enam provinsi ditetapkan sebagai wilayah prioritas penanganan oleh BNPB dan Kementerian Kehutanan: Riau, Jambi, Sumatera Selatan, Kalimantan Barat, Kalimantan Tengah, dan Kalimantan Selatanâ€”serta kabut asap pekat yang turut menyelimuti Berau di Kalimantan Timur dan Kayong Utara di Kalimantan Barat.",
-      "Dampaknya langsung terasa pada kehidupan sehari-hari warga. Kualitas udara memburuk, suhu meningkat, ancaman infeksi saluran pernapasan akut (ISPA) meluas, dan aktivitas sekolah di wilayah terdampak kabut asap mulai dialihkan ke pembelajaran jarak jauh atau diliburkan. Pada 22 Agustus 2026, Presiden Prabowo Subianto turun langsung meninjau kesiapan penanganan karhutla di Kalimantan Barat."
+      "Kemarau panjang pada Agustus 2026 kembali memicu kebakaran hutan dan lahan (karhutla) di lima provinsi Kalimantan. Pada 19 Agustus 2026 pukul 07.00 WIB, sistem SIPONGI Kementerian Kehutanan mendeteksi 518 titik panas berkepercayaan tinggi. Sebarannya meliputi 259 titik di Kalimantan Barat, 242 titik di Kalimantan Tengah, dan 17 titik di Kalimantan Selatan.",
+      "Data BNPB mencatat luas terbakar di Kalimantan Barat mencapai 28.680,47 hektare hingga 9 Agustus 2026. Di Kalimantan Tengah, BPBPK melaporkan 1.639 kejadian seluas 4.499,21 hektare dari 19.992 titik panas selama 1 Januari hingga 22 Agustus 2026. Untuk provinsi yang sama, analisis satelit Kementerian Kehutanan mencatat 7.634,46 hektare. Adapun di Kalimantan Timur, BPBD mendata 430 titik karhutla seluas 1.260,92 hektare hingga 22 Agustus 2026.",
+      "Kabut asap langsung mengganggu aktivitas warga dan transportasi. Pada 19 Agustus, jarak pandang turun hingga 400 meter di Bandara Syamsudin Noor, 1,2 kilometer di Bandara Supadio, dan 3 kilometer di Palangka Raya. Pemantau IQAir di Kalimantan Tengah bahkan mencatat indeks 564 berstatus berbahaya pada 28 Agustus pagi, meningkatkan risiko infeksi saluran pernapasan akut (ISPA) bagi anak-anak dan lansia.",
+      "Karhutla berulang di lahan gambut menunjukkan masalah ini tidak bersumber dari cuaca kering semata. Pengawasan pembukaan lahan, perlindungan gambut, dan penegakan hukum terhadap pelanggar perlu dijalankan sebelum musim kemarau tiba."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Forest_Fire_in_Berau.jpg/1280px-Forest_Fire_in_Berau.jpg",
-      "caption": "Dokumentasi langsung kebakaran hutan dan kabut asap di Berau, Kalimantan Timur pada 19 Agustus 2026 yang mencemari udara dan mengancam kesehatan warga.",
+      "caption": "Dokumentasi langsung kebakaran hutan dan kabut asap di Berau, Kalimantan Timur pada 19 Agustus 2026, ketika lima provinsi di Kalimantan menghadapi kepungan asap karhutla.",
       "catalogCode": "ARSIP-2026-08",
       "source": "Wikimedia Commons",
       "photographer": "Mesa Kala",
@@ -544,68 +587,69 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     },
     "quotes": [
       {
-        "text": "Dalam arahannya saat meninjau penanganan karhutla di Kalimantan, pemerintah menegaskan sikap tegas tanpa toleransi (zero tolerance) terhadap pembakaran lahan dan meminta penguatan pencegahan berbasis tata kelola gambut.",
-        "speaker": "Arahan Presiden Prabowo Subianto",
-        "role": "Peninjauan Penanganan Karhutla Kalimantan Barat",
-        "date": "22 Agustus 2026",
-        "sourceLabel": "Sekretariat Negara / Liputan Siaran",
-        "sourceUrl": "https://www.setneg.go.id/",
+        "text": "Sistem SIPONGI Kemenhut mendeteksi 518 titik panas berkepercayaan tinggi pada 19 Agustus 2026; luas terbakar tercatat 28.680,47 hektare di Kalbar, 4.499,21–7.634,46 hektare di Kalteng, serta 1.260,92 hektare di Kaltim hingga 22 Agustus 2026.",
+        "speaker": "SIPONGI Kemenhut, BNPB, BPBPK Kalteng & BPBD Kaltim",
+        "role": "Pemantauan Resmi Karhutla Kalimantan",
+        "date": "9–22 Agustus 2026",
+        "sourceLabel": "Human Initiative",
+        "sourceUrl": "https://human-initiative.org/situation-report-1-karhutla-kalimantan/",
         "isSummary": true
       },
       {
-        "text": "Pemerintah melalui kanal pemeriksaan fakta membantah hoaks media sosial yang mengeklaim anggaran MBG nasional dihentikan untuk pemadaman karhutla; penyesuaian penyaluran hanya berlaku sementara di sekolah yang diliburkan akibat asap.",
-        "speaker": "Klarifikasi Resmi Pemerintah & BGN",
-        "role": "Penanganan Disinformasi Karhutla & MBG",
-        "date": "Agustusâ€“September 2026",
-        "sourceLabel": "Komdigi & Detikcom",
-        "sourceUrl": "https://www.komdigi.go.id/",
+        "text": "Jarak pandang turun hingga 400 meter di Bandara Syamsudin Noor dan 1,2 kilometer di Bandara Supadio pada 19 Agustus, sementara IQAir Kalimantan Tengah mencatat indeks 564 berstatus berbahaya pada 28 Agustus pagi.",
+        "speaker": "Laporan Pemantauan Udara & Transportasi",
+        "role": "Dampak Kabut Asap Kalimantan",
+        "date": "19 & 28 Agustus 2026",
+        "sourceLabel": "Mongabay Indonesia",
+        "sourceUrl": "https://mongabay.co.id/2026/08/28/gambut-kalimantan-tengah-terus-membara",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Dokumentasi Foto Kebakaran Hutan di Berau, Kalimantan Timur",
-        "publisher": "Mesa Kala / Wikimedia Commons",
-        "date": "19 Agustus 2026",
-        "url": "https://commons.wikimedia.org/wiki/File:Forest_Fire_in_Berau.jpg",
-        "type": "Arsip Media"
-      },
-      {
-        "title": "Dokumentasi Kunjungan Pesawat RI 1 di Bandara Supadio, Kalimantan Barat",
-        "publisher": "Asleep15 / Wikimedia Commons",
+        "title": "Situation Report #1 Karhutla Kalimantan (mengutip SIPONGI Kemenhut, BNPB, BPBPK Kalteng)",
+        "publisher": "Human Initiative",
         "date": "22 Agustus 2026",
-        "url": "https://commons.wikimedia.org/wiki/File:Foto_Pesawat_RI_1_di_Bandara_Supadio_pada_kunjungannya_ke_Kalimantan_Barat_pada_tanggal_22_Agustus_2026_03.jpg",
-        "type": "Arsip Media"
+        "url": "https://human-initiative.org/situation-report-1-karhutla-kalimantan/",
+        "type": "Kajian / Masyarakat Sipil"
       },
       {
-        "title": "Laporan Dampak El Nino dan Puncak Karhutla 2026",
-        "publisher": "Detikcom / UPI",
-        "date": "Agustus 2026",
-        "url": "https://www.detik.com/",
+        "title": "Gambut Kalimantan Tengah Terus Membara",
+        "publisher": "Mongabay Indonesia",
+        "date": "28 Agustus 2026",
+        "url": "https://mongabay.co.id/2026/08/28/gambut-kalimantan-tengah-terus-membara",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Karhutla Kaltim Bakar 1.260 Ha, Kutai Barat Jadi Wilayah Terparah",
+        "publisher": "Kontan.co.id",
+        "date": "23 Agustus 2026",
+        "url": "https://regional.kontan.co.id/news/karhutla-kaltim-bakar-1260-hektare-kutai-barat-jadi-wilayah-terparah",
         "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-09",
-    "slug": "september-2026-api-belum-padam-penanganan-belum-tuntas",
+    "slug": "september-2026-duka-dari-rimba-ketapang",
     "monthIndex": 9,
     "monthName": "September",
     "monthShort": "SEP",
     "year": 2026,
-    "title": "Api Belum Padam, Penanganan Belum Tuntas",
-    "questionMark": "Ketika luas lahan terbakar menembus 1,9 juta hektare dan asap melintas batas negara, sejauh mana penegakan hukum menyentuh kawasan konsesi?",
-    "location": "Kalimantan Barat, Sumatra Selatan, Kalimantan Tengah & Regional",
-    "themeTag": "Darurat Asap & Konsesi Lahan",
-    "shortIntro": "Menjelang akhir September 2026, akumulasi lahan terbakar melonjak menembus 1,91â€“1,92 juta hektare; kabut asap pekat melumpuhkan ribuan jadwal penerbangan dan melintas hingga negara tetangga, sementara WALHI menyoroti titik api di kawasan konsesi.",
+    "title": "Duka dari Rimba Ketapang",
+    "questionMark": "Jika evakuasi orangutan seperti Sempurna sering terlambat saat kondisinya sudah kritis, bagaimana memastikan pencegahan karhutla berjalan seiring perlindungan habitat satwa liar?",
+    "location": "Ketapang, Kalimantan Barat & Samboja, Kaltim",
+    "themeTag": "Konservasi & Krisis Asap",
+    "shortIntro": "Kematian orangutan bernama Sempurna di Ketapang menyoroti kerentanan satwa liar di tengah krisis asap dan menyempitnya habitat.",
     "leadNarrative": [
-      "Alih-alih mereda, krisis karhutla mencapai skala yang jauh lebih mengkhawatirkan sepanjang September 2026. Berdasarkan pemantauan Nusantara Atlas dan laporan berbagai instansi terkait, akumulasi luas lahan terbakar di Indonesia melonjak drastis hingga menembus 1,91 hingga 1,92 juta hektare menjelang akhir bulan.",
-      "Kalimantan Barat mencatatkan indikasi luas lahan terbakar sangat tinggi pada awal hingga pertengahan September, sebelum episentrum kebakaran turut meluas hebat ke Sumatera Selatan, Kalimantan Tengah, dan sebagian Kalimantan Timur. Kabut asap pekat tidak hanya mengganggu kesehatan dan menunda ratusan hingga ribuan penerbangan domestik, tetapi juga terdeteksi melintas batas hingga ke Malaysia dan Singapura (dengan indeks kualitas udara di Kuala Lumpur sempat menyentuh AQI 200 pada 18 September 2026).",
-      "Presiden Prabowo Subianto menggelar rapat terbatas khusus pada September 2026 untuk mempercepat pemadaman melalui Operasi Modifikasi Cuaca (OMC) maraton, puluhan armada water bombing, dan puluhan ribu personel satgas darat. Namun di sisi hulu, organisasi lingkungan seperti WALHI menyoroti bahwa banyak titik panas berada di dalam kawasan konsesi korporasi (HGU dan PBPH), sehingga penegakan hukum dinilai belum menyentuh akar persoalan."
+      "Kisah orangutan jantan dewasa bernama Sempurna menjadi sorotan utama krisis ekologis Kalimantan sepanjang September 2026. Warga melaporkan kondisinya pada Minggu, 30 Agustus 2026, sekitar pukul 07.00 WIB di kebun sawit di Dusun Sempurna, Desa Kuala Satong, Kecamatan Matan Hilir Utara, Kabupaten Ketapang, Kalimantan Barat. Satwa itu ditemukan sangat lemah, tidak mampu berdiri, dan kesulitan bernapas.",
+      "Tim Balai Konservasi Sumber Daya Alam (BKSDA) Kalimantan Barat bersama Yayasan Inisiasi Alam Rehabilitasi Indonesia (YIARI) segera memberi terapi oksigen dan cairan infus. Sempurna lalu dibawa ke pusat rehabilitasi YIARI sekitar pukul 11.30 WIB, tetapi kondisinya terus menurun hingga dinyatakan mati pada pukul 15.20 WIB.",
+      "Hasil nekropsi 1 September 2026 yang dirilis BKSDA Kalimantan Barat pada 3 September menemukan perubahan patologis pada paru-paru, jantung, dan ginjal. Pada paru-paru ditemukan kongesti serta atelektasis parsial. BKSDA menyatakan temuan tersebut diduga berkaitan dengan paparan asap karhutla yang memicu hipoksia akut dan gangguan kardiovaskular.",
+      "Sempurna adalah orangutan ketujuh yang dievakuasi BKSDA Kalbar dan YIARI sepanjang Agustus 2026. Di Kalimantan Timur, BKSDA dan Yayasan Jejak Pulang juga mengevakuasi 11 orangutan dari Sekolah Hutan Samboja pada 1 September 2026. Penyelamatan saat satwa sudah kritis sering kali terlambat, sehingga pencegahan karhutla harus berjalan seiring perlindungan habitat satwa liar."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Haze_in_Kuala_Lumpur_%28September_2026%2C_AQI_200%29.jpg/1280px-Haze_in_Kuala_Lumpur_%28September_2026%2C_AQI_200%29.jpg",
-      "caption": "Kabut asap lintas batas pada 18 September 2026 yang menyelimuti kawasan regional hingga Kuala Lumpur (AQI 200) akibat puncak kebakaran hutan dan lahan Indonesia September 2026.",
+      "caption": "Arsip kontekstual kabut asap pekat pada September 2026 akibat kebakaran hutan dan lahan—krisis asap yang turut mengancam satwa liar seperti orangutan Sempurna di Ketapang, Kalimantan Barat.",
       "catalogCode": "ARSIP-2026-09",
       "source": "Wikimedia Commons",
       "photographer": "Renek78",
@@ -613,72 +657,73 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "18 September 2026",
       "license": "CC0 (Public Domain Dedication)",
       "mediaStatus": "event-2026-open",
-      "transparencyNote": "Foto dokumenter autentik berlisensi CC0 diambil pada 18 September 2026, memperlihatkan dampak nyata kabut asap lintas batas dari krisis karhutla September 2026."
+      "transparencyNote": "Foto dokumenter autentik berlisensi CC0 diambil pada 18 September 2026 yang memperlihatkan kepekatan kabut asap karhutla pada periode krisis ekologis Kalimantan September 2026."
     },
     "quotes": [
       {
-        "text": "WALHI menyoroti bahwa sebagian besar titik panas selama periode September 2026 terpantau di dalam kawasan konsesi korporasi (HGU dan PBPH), sehingga penegakan hukum serta pencabutan izin bagi pelanggar menjadi kunci penghentian krisis berulang.",
-        "speaker": "Wahana Lingkungan Hidup Indonesia (WALHI)",
-        "role": "Pemantauan Karhutla & Konsesi Lahan",
-        "date": "September 2026",
-        "sourceLabel": "WALHI",
-        "sourceUrl": "https://www.walhi.or.id/",
+        "text": "Hasil nekropsi 1 September 2026 menemukan perubahan patologis pada paru-paru (kongesti dan atelektasis parsial), jantung, dan ginjal Sempurna yang diduga berkaitan dengan paparan asap karhutla pemicu hipoksia akut dan gangguan kardiovaskular.",
+        "speaker": "BKSDA Kalimantan Barat",
+        "role": "Siaran Pers Nekropsi Orangutan Sempurna",
+        "date": "3 September 2026",
+        "sourceLabel": "Kementerian Kehutanan RI",
+        "sourceUrl": "https://www.kehutanan.go.id/pers/bksda-kalbar-tangani-orangutan-sempurna-yang-diduga-terdampak-asap-karhutla",
         "isSummary": true
       },
       {
-        "text": "Pemerintah mengerahkan operasi gabungan puluhan ribu personel darat, armada water bombing, serta Operasi Modifikasi Cuaca lintas posko utama Sumatra dan Kalimantan untuk menekan titik api aktif.",
-        "speaker": "Satgas Gabungan Karhutla (BNPB, BMKG, Kemenhut)",
-        "role": "Operasi Penanganan Darurat Karhutla",
-        "date": "September 2026",
-        "sourceLabel": "Sekretariat Negara RI",
-        "sourceUrl": "https://www.setneg.go.id/",
+        "text": "Sempurna adalah orangutan ketujuh yang dievakuasi BKSDA Kalbar dan YIARI sepanjang Agustus 2026; di Kalimantan Timur, BKSDA dan Yayasan Jejak Pulang juga mengevakuasi 11 orangutan dari Sekolah Hutan Samboja pada 1 September 2026.",
+        "speaker": "Catatan Evakuasi Satwa Liar",
+        "role": "BKSDA Kalbar, YIARI & Yayasan Jejak Pulang",
+        "date": "Agustus–September 2026",
+        "sourceLabel": "ANTARA News",
+        "sourceUrl": "https://www.antaranews.com/berita/5730680/kisah-sempurna-dan-ancaman-karhutla-bagi-orangutan-kalimantan",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Laporan Akumulasi Karhutla dan Operasi Modifikasi Cuaca 2026",
-        "publisher": "Detikcom / BNPB",
-        "date": "September 2026",
-        "url": "https://www.detik.com/",
+        "title": "Siaran Pers No. SP.486/HKLN/09/2026: BKSDA Kalbar Tangani Orangutan Sempurna yang Diduga Terdampak Asap Karhutla",
+        "publisher": "Kementerian Kehutanan RI (BKSDA Kalbar)",
+        "date": "3 September 2026",
+        "url": "https://www.kehutanan.go.id/pers/bksda-kalbar-tangani-orangutan-sempurna-yang-diduga-terdampak-asap-karhutla",
+        "type": "Dokumen Resmi"
+      },
+      {
+        "title": "Orangutan Sempurna Diduga Mati akibat Paru-paru Terpapar Asap Karhutla di Ketapang Kalbar",
+        "publisher": "Kompas.com",
+        "date": "4 September 2026",
+        "url": "https://regional.kompas.com/read/2026/09/04/133300978/orangutan-sempurna-diduga-mati-akibat-paru-paru-terpapar-asap-karhutla-di",
         "type": "Laporan Berita"
       },
       {
-        "title": "Analisis Sebaran Hotspot di Wilayah HGU dan PBPH",
-        "publisher": "WALHI",
-        "date": "September 2026",
-        "url": "https://www.walhi.or.id/",
-        "type": "Kajian / Masyarakat Sipil"
-      },
-      {
-        "title": "Dokumentasi Kabut Asap Regional September 2026",
-        "publisher": "Wikimedia Commons (Renek78)",
-        "date": "18 September 2026",
-        "url": "https://commons.wikimedia.org/wiki/File:Haze_in_Kuala_Lumpur_(September_2026,_AQI_200).jpg",
-        "type": "Arsip Media"
+        "title": "Kisah Sempurna dan ancaman karhutla bagi orangutan Kalimantan",
+        "publisher": "ANTARA News",
+        "date": "8 September 2026",
+        "url": "https://www.antaranews.com/berita/5730680/kisah-sempurna-dan-ancaman-karhutla-bagi-orangutan-kalimantan",
+        "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-10",
-    "slug": "oktober-2026-ketika-daerah-berasap-pemimpin-jadi-sorotan",
+    "slug": "oktober-2026-polemik-gubernur-kaltim-ke-singapura-saat-karhutla",
     "monthIndex": 10,
     "monthName": "Oktober",
     "monthShort": "OKT",
     "year": 2026,
-    "title": "Ketika Daerah Berasap, Pemimpin Jadi Sorotan",
-    "questionMark": "Di saat warga menghirup asap pekat dan angka ISPA meningkat, standar empati dan akuntabilitas apa yang layak dituntut dari para pemimpin publik?",
-    "location": "Jakarta (Istana Merdeka), Kalimantan Tengah (Tanjung Puting) & Sumatra",
-    "themeTag": "Kepemimpinan & Krisis Asap",
-    "shortIntro": "Saat asap karhutla belum juga reda hingga Oktober 2026â€”termasuk mengancam Taman Nasional Tanjung Putingâ€”Presiden memimpin ratas berulang dan mengerahkan Hercules, sementara sejumlah kepala daerah menuai kritik keras publik atas krisis empati.",
+    "title": "Polemik Gubernur Kaltim ke Singapura saat Karhutla",
+    "questionMark": "Saat kabut asap memaksa sekolah belajar jarak jauh dan ISPU menyentuh kategori Tidak Sehat, cukupkah izin administratif menjawab tuntutan etika kepemimpinan di masa krisis?",
+    "location": "Kalimantan Timur • Singapura",
+    "themeTag": "Etika Kepemimpinan & Karhutla",
+    "shortIntro": "Keberangkatan Gubernur Kalimantan Timur Rudy Mas'ud ke Singapura saat warganya menghadapi kabut asap memicu perdebatan soal etika kepemimpinan di masa krisis.",
     "leadNarrative": [
-      "Memasuki Oktober 2026, kabut asap masih menyelimuti banyak wilayah Kalimantan dan Sumatra, mendorong lonjakan kasus Infeksi Saluran Pernapasan Akut (ISPA), mengganggu sekolah dan penerbangan, serta mengancam kawasan konservasi penting seperti Taman Nasional Tanjung Puting di Kalimantan Tengah.",
-      "Di tingkat pusat, Presiden Prabowo Subianto memimpin rapat terbatas secara berkala di Istana Merdekaâ€”tercatat pada 12 dan 19 Oktober 2026â€”untuk mengoordinasikan pengerahan armada udara termasuk pesawat Hercules guna penyemaian dry ice modifikasi cuaca, penguatan satgas darat TNI-Polri, serta rencana penguatan kapasitas polisi hutan. Kemendagri juga mendesak pemerintah daerah memaksimalkan anggaran Belanja Tidak Terduga (BTT).",
-      "Namun di ruang publik dan media sosial, sorotan tajam justru mengarah pada sikap sejumlah kepala daerah di wilayah terdampak kabut asap. Pernyataan pejabat yang dinilai kurang peka terhadap penderitaan warga, agenda perjalanan dinas/luar negeri di tengah darurat asap, hingga perdebatan panas dengan mahasiswa memantik krisis kepercayaan. Komisi IV DPR RI pun mendesak adanya target waktu dan indikator keberhasilan pemadaman yang terukur."
+      "Hingga 13 Oktober 2026, Pusdalops-PB BPBD Kalimantan Timur mencatat 2.162 kejadian karhutla dengan luas terdampak 8.713,14 hektare sepanjang tahun. Pada paruh pertama Oktober saja terjadi 311 kejadian. Kabut asap sempat mendorong Indeks Standar Pencemar Udara (ISPU) ke angka 181 kategori Tidak Sehat hingga memaksa sekolah menerapkan pembelajaran jarak jauh.",
+      "Di tengah situasi itu, foto Gubernur Kalimantan Timur Rudy Mas'ud berada di Singapura beredar luas di media sosial sejak Senin, 12 Oktober 2026. Kritik publik segera menguat. Rudy diketahui berangkat pada Sabtu, 10 Oktober 2026, dan kembali ke Kalimantan Timur pada Selasa, 13 Oktober 2026.",
+      "Kepala Dinas Komunikasi dan Informatika Kaltim Ririn Sari Dewi menjelaskan perjalanan tersebut memakai dana pribadi untuk pemeriksaan kesehatan rutin di Rumah Sakit Mount Elizabeth, Singapura, pada 11 Oktober. Ia juga menyatakan keberangkatan Rudy telah mendapat persetujuan lisan Menteri Dalam Negeri.",
+      "Pakar kebijakan publik Universitas Gadjah Mada (UGM) Agustinus Subarsono pada 15 Oktober 2026 menilai izin administratif belum menjawab persoalan etika dan empati. Saat wilayah dilanda kabut asap pekat, kehadiran kepala daerah di tengah warga mencerminkan komitmen mendahulukan kepentingan umum. Polemik ini menegaskan pentingnya keterbukaan alasan kepergian, kejelasan pendelegasian tugas, dan komunikasi krisis kepada warga."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Asap_kebakaran_hutan_Kalimantan_yang_menyebar_ke_langit_Jakarta.jpg",
-      "caption": "Penampakan sebaran asap pekat kebakaran hutan Kalimantan dari udara pada 18 Oktober 2026â€”momen ketika krisis asap masih membelit daerah dan kepemimpinan pusat maupun daerah menjadi sorotan publik.",
+      "caption": "Penampakan sebaran asap pekat kebakaran hutan Kalimantan dari udara pada 18 Oktober 2026—momen ketika darurat karhutla dan etika kepemimpinan di daerah menjadi sorotan publik.",
       "catalogCode": "ARSIP-2026-10",
       "source": "Wikimedia Commons",
       "photographer": "Annidafattiya",
@@ -690,68 +735,76 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     },
     "quotes": [
       {
-        "text": "Dalam rapat terbatas 12 dan 19 Oktober 2026 di Istana Merdeka, Presiden menginstruksikan pengerahan terpadu pesawat Hercules untuk operasi modifikasi cuaca, puluhan ribu personel gabungan, serta penguatan bertahap polisi hutan.",
-        "speaker": "Ringkasan Arahan Rapat Terbatas Presiden RI",
-        "role": "Istana Merdeka, Jakarta",
-        "date": "12 & 19 Oktober 2026",
-        "sourceLabel": "Sekretariat Kabinet RI",
-        "sourceUrl": "https://setkab.go.id/",
+        "text": "Perjalanan Gubernur Rudy Mas'ud ke Singapura pada 10–13 Oktober 2026 memakai dana pribadi untuk pemeriksaan kesehatan rutin di Rumah Sakit Mount Elizabeth pada 11 Oktober dan telah mendapat persetujuan lisan Menteri Dalam Negeri.",
+        "speaker": "Ririn Sari Dewi",
+        "role": "Kepala Diskominfo Kalimantan Timur",
+        "date": "13–14 Oktober 2026",
+        "sourceLabel": "Kompas.com",
+        "sourceUrl": "https://regional.kompas.com/read/2026/10/14/100300578/gubernur-kaltim-rudy-masud-pergi-ke-singapura-di-tengah-kabut-asap",
         "isSummary": true
       },
       {
-        "text": "Komisi IV DPR RI menyoroti meluasnya dampak karhutla hingga belasan provinsi dan mendesak pemerintah pusat maupun daerah menetapkan target waktu serta indikator keberhasilan penanganan yang transparan.",
-        "speaker": "Komisi IV DPR RI",
-        "role": "Pengawasan Parlemen Bidang Kehutanan & Lingkungan",
-        "date": "Oktober 2026",
-        "sourceLabel": "DPR RI",
-        "sourceUrl": "https://www.dpr.go.id/",
+        "text": "Izin administratif belum menjawab persoalan etika dan empati; saat wilayah dilanda kabut asap pekat, kehadiran kepala daerah di tengah warga mencerminkan komitmen mendahulukan kepentingan umum.",
+        "speaker": "Agustinus Subarsono",
+        "role": "Pakar Kebijakan Publik UGM",
+        "date": "15 Oktober 2026",
+        "sourceLabel": "Suara.com",
+        "sourceUrl": "https://www.suara.com/news/2026/10/15/181150/gubernur-kaltim-ke-singapura-saat-karhutla-pakar-soroti-etika-dan-empati-kepemimpinan",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Rilis Resmi Rapat Terbatas Penanganan Karhutla 12 & 19 Oktober 2026",
-        "publisher": "Sekretariat Kabinet RI / PresidenRI.go.id",
+        "title": "Darurat Karhutla dan Kekeringan Kalimantan Timur: Ribuan Hektar Terbakar, Eskalasi Dampak Ancam Samarinda",
+        "publisher": "Pemerintah Provinsi Kalimantan Timur",
         "date": "Oktober 2026",
-        "url": "https://setkab.go.id/",
+        "url": "https://www.kaltimprov.go.id/detailberita/darurat-karhutla-dan-kekeringan-kalimantan-timur-ribuan-hektar-terbakar-eskaiasi-dampak-ancam-samarinda",
         "type": "Dokumen Resmi"
       },
       {
-        "title": "Berita Parlemen: Sorotan Komisi IV atas Krisis Asap Nasional",
-        "publisher": "DPR RI",
-        "date": "Oktober 2026",
-        "url": "https://www.dpr.go.id/",
-        "type": "Dokumen Resmi"
+        "title": "Gubernur Kaltim Rudy Mas'ud Pergi ke Singapura di Tengah Kabut Asap, Diskominfo: Dapat Izin Mendagri",
+        "publisher": "Kompas.com",
+        "date": "14 Oktober 2026",
+        "url": "https://regional.kompas.com/read/2026/10/14/100300578/gubernur-kaltim-rudy-masud-pergi-ke-singapura-di-tengah-kabut-asap",
+        "type": "Laporan Berita"
       },
       {
-        "title": "Dokumentasi Udara Sebaran Asap Karhutla Kalimantan 18 Oktober 2026",
-        "publisher": "Annidafattiya / Wikimedia Commons",
-        "date": "18 Oktober 2026",
-        "url": "https://commons.wikimedia.org/wiki/File:Asap_kebakaran_hutan_Kalimantan_yang_menyebar_ke_langit_Jakarta.jpg",
-        "type": "Arsip Media"
+        "title": "Gubernur Kaltim ke Singapura Saat Karhutla, Pakar Soroti Etika dan Empati Kepemimpinan",
+        "publisher": "Suara.com",
+        "date": "15 Oktober 2026",
+        "url": "https://www.suara.com/news/2026/10/15/181150/gubernur-kaltim-ke-singapura-saat-karhutla-pakar-soroti-etika-dan-empati-kepemimpinan",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Viral Gubernur Rudy Mas'ud di Singapura saat Karhutla, Pemprov Kaltim Klarifikasi",
+        "publisher": "SuaraKaltim.id",
+        "date": "13 Oktober 2026",
+        "url": "https://kaltim.suara.com/read/2026/10/13/094048/viral-gubernur-rudy-masud-di-singapura-saat-karhutla-pemprov-kaltim-klarifikasi",
+        "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-11",
-    "slug": "november-2026-badak-jawa-konservasi-atau-keputusan-terburu-buru",
+    "slug": "november-2026-polemik-relokasi-badak-jawa-ke-alas-purwo",
     "monthIndex": 11,
     "monthName": "November",
     "monthShort": "NOV",
     "year": 2026,
-    "title": "Badak Jawa: Konservasi atau Keputusan Terburu-buru?",
-    "questionMark": "Untuk menyelamatkan spesies yang tersisa kurang dari seratus individu, apakah pemindahan habitat solusi penyelamatan atau pertaruhan ekologis tanpa konsensus sains?",
-    "location": "Taman Nasional Ujung Kulon, Banten â€¢ Antalya (COP31) & DPR RI",
+    "title": "Polemik Relokasi Badak Jawa ke Alas Purwo",
+    "questionMark": "Untuk menyelamatkan sekitar 100 ekor badak jawa yang tersisa di Ujung Kulon, mengapa rencana relokasi harus bertumpu pada kajian ilmiah menyeluruh dan bukan sekadar wacana?",
+    "location": "TN Ujung Kulon, Banten • TN Alas Purwo, Banyuwangi",
     "themeTag": "Konservasi & Kebijakan Sains",
-    "shortIntro": "Wacana pemindahan sebagian Badak Jawa dari Ujung Kulon yang dilontarkan di sela COP31 Antalya pada 12 November 2026 memicu protes ilmuwan dan pegiat lingkungan, hingga Kemenhut dan DPR memastikan konservasi tetap difokuskan di Ujung Kulon pada 8 Desember 2026.",
+    "shortIntro": "Wacana pemindahan sebagian badak jawa ke Taman Nasional Alas Purwo memicu perdebatan soal dasar ilmiah konservasi dan perlindungan Ujung Kulon.",
     "leadNarrative": [
-      "Polemik konservasi satwa paling langka di Indonesia mencuat pada 12 November 2026, ketika Utusan Khusus Presiden Bidang Iklim dan Energi, Hashim Djojohadikusumo, melontarkan gagasan pemindahan (translokasi/relokasi) sebagian populasi Badak Jawa (Rhinoceros sondaicus) dari Taman Nasional Ujung Kulon (TNUK) untuk membentuk habitat kedua di sela-sela Konferensi Perubahan Iklim PBB (COP31) di Antalya, Turki.",
-      "Gagasan tersebut dilandasi kekhawatiran mitigasi bencanaâ€”mengingat seluruh populasi Badak Jawa yang diperkirakan tersisa sekitar 74â€“99 individu terkonsentrasi di satu habitat tunggal di Ujung Kulon yang rawan tsunami dan erupsi Gunung Anak Krakatau. Sempat beredar wacana lokasi alternatif seperti Taman Nasional Alas Purwo di Jawa Timur.",
-      "Namun rencana tersebut langsung menuai penolakan luas dari ilmuwan konservasi, organisasi lingkungan seperti WALHI, akademisi, hingga mahasiswa yang menilai translokasi satwa berstatus Critically Endangered sangat berisiko tanpa kajian daya dukung ekologis yang matangâ€”bahkan berujung surat penolakan ke UNESCO. Merespons polemik ini, Menteri Kehutanan Raja Juli Antoni dalam Rapat Kerja bersama Komisi IV DPR RI pada 8 Desember 2026 akhirnya menegaskan Kemenhut tidak akan merekomendasikan pemindahan tanpa bukti saintifik kuat, dan memfokuskan penguatan habitat alami Ujung Kulon serta pembangunan biobank genetik bersama IPB."
+      "Seluruh populasi liar badak jawa (Rhinoceros sondaicus), yang jumlahnya diperkirakan berkisar 100 ekor, kini hanya bertahan di Taman Nasional Ujung Kulon, Banten. Pada 12 November 2026 di sela Konferensi Iklim PBB (COP31) di Antalya, Turki, Utusan Khusus Presiden Bidang Iklim dan Energi Hashim Djojohadikusumo melontarkan gagasan baru. Ia mengusulkan pemindahan sebagian badak jawa ke Taman Nasional Alas Purwo, Banyuwangi, Jawa Timur.",
+      "Hashim beralasan tsunami akibat gempa atau letusan Gunung Anak Krakatau dapat memusnahkan seluruh populasi jika hanya bertumpu di satu kawasan. Gagasan itu segera memicu kritik. Wahana Lingkungan Hidup Indonesia (WALHI) menolak badak jawa dijadikan eksperimen kebijakan, mempertanyakan kapasitas Hashim, dan menyoal daya dukung Alas Purwo yang sudah dihuni banteng jawa serta macan tutul jawa.",
+      "Peneliti Ahli Utama Pusat Riset Ekologi BRIN Prof. Hendra Gunawan pada 17 November 2026 menjelaskan Alas Purwo belum masuk empat lokasi yang dikaji pada 2009 dan 2015. Karena itu, kawasan tersebut memerlukan kajian ilmiah tersendiri. Sementara itu, Direktur Forests and Wildlife WWF-Indonesia M. Ali Imron menilai populasi liar kedua layak dipertimbangkan sebagai mitigasi kepunahan, asalkan kajian ekologis matang dan perlindungan Ujung Kulon tetap utama.",
+      "Menanggapi polemik, Kementerian Kehutanan pada pertengahan hingga 19 November 2026 menegaskan Ujung Kulon tetap menjadi rumah utama badak jawa. Wacana Alas Purwo belum menjadi keputusan resmi dan tidak akan dijalankan tanpa kajian ilmiah menyeluruh."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ujung_Kulon_National_Park%2C_2014.jpg/1280px-Ujung_Kulon_National_Park%2C_2014.jpg",
-      "caption": "Arsip kontekstual lanskap Taman Nasional Ujung Kulon, Pandeglang, Bantenâ€”satu-satunya habitat alami Badak Jawa (Rhinoceros sondaicus) di dunia yang menjadi pusat polemik relokasi pada Novemberâ€“Desember 2026.",
+      "caption": "Arsip kontekstual lanskap Taman Nasional Ujung Kulon, Banten—rumah utama satu-satunya populasi liar badak jawa (Rhinoceros sondaicus) yang menjadi pusat polemik wacana relokasi ke Alas Purwo pada November 2026.",
       "catalogCode": "ARSIP-2026-11",
       "source": "Wikimedia Commons",
       "photographer": "Achmad Soerio Hutomo",
@@ -759,72 +812,80 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "17 Mei 2014",
       "license": "CC BY 2.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY 2.0 ini menampilkan lanskap asli Taman Nasional Ujung Kulon (2014) sebagai konteks ekologis habitat Badak Jawa dalam perdebatan kebijakan Novemberâ€“Desember 2026."
+      "transparencyNote": "Foto berlisensi CC BY 2.0 ini menampilkan lanskap asli Taman Nasional Ujung Kulon (2014) sebagai konteks ekologis habitat badak jawa dalam perdebatan kebijakan November 2026."
     },
     "quotes": [
       {
-        "text": "Dalam Rapat Kerja bersama Komisi IV DPR RI pada 8 Desember 2026, Menteri Kehutanan Raja Juli Antoni menegaskan bahwa Kementerian Kehutanan tidak akan mengeluarkan rekomendasi pemindahan Badak Jawa dari habitat alaminya di Ujung Kulon tanpa kajian dan rekomendasi saintifik yang kuat dari para ilmuwan.",
-        "speaker": "Raja Juli Antoni",
-        "role": "Menteri Kehutanan Republik Indonesia",
-        "date": "8 Desember 2026",
-        "sourceLabel": "Kementerian Kehutanan RI",
-        "sourceUrl": "https://www.kehutanan.go.id/",
+        "text": "Hashim Djojohadikusumo mengusulkan pemindahan sebagian badak jawa ke Taman Nasional Alas Purwo demi mitigasi risiko tsunami atau letusan Gunung Anak Krakatau; WALHI menolak badak jawa dijadikan eksperimen kebijakan dan menyoal daya dukung Alas Purwo.",
+        "speaker": "Hashim Djojohadikusumo vs WALHI",
+        "role": "Polemik Relokasi Badak Jawa",
+        "date": "November 2026",
+        "sourceLabel": "Mongabay Indonesia",
+        "sourceUrl": "https://mongabay.co.id/2026/11/21/7-sorotan-dalam-polemik-rencana-pemindahan-badak-jawa/",
         "isSummary": true
       },
       {
-        "text": "WALHI bersama kalangan akademisi memperingatkan bahwa translokasi satwa berstatus sangat terancam punah tanpa kajian kecocokan ekologis jangka panjang membawa risiko kematian tinggi; prioritas utama seharusnya penuntasan perburuan liar dan perlindungan Ujung Kulon.",
-        "speaker": "WALHI & Kalangan Akademisi Konservasi",
-        "role": "Tanggapan atas Wacana Relokasi Badak Jawa",
-        "date": "November 2026",
-        "sourceLabel": "WALHI / Tirto.id",
-        "sourceUrl": "https://www.walhi.or.id/",
+        "text": "Prof. Hendra Gunawan (BRIN) menyebut Alas Purwo belum masuk empat lokasi kajian 2009 dan 2015 sehingga perlu kajian ilmiah tersendiri, sementara Kementerian Kehutanan menegaskan Ujung Kulon tetap rumah utama dan wacana Alas Purwo belum menjadi keputusan resmi.",
+        "speaker": "BRIN, WWF-Indonesia & Kementerian Kehutanan",
+        "role": "Sikap Peneliti & Otoritas Konservasi",
+        "date": "17–19 November 2026",
+        "sourceLabel": "BRIN",
+        "sourceUrl": "https://www.brin.go.id/news/131554/menjaga-masa-depan-badak-jawa-belajar-dari-dua-dekade-kajian-habitat-kedua",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Siaran Pers Rapat Kerja Komisi IV DPR RI & Kemenhut tentang Konservasi Badak Jawa",
-        "publisher": "Kementerian Kehutanan RI",
-        "date": "8 Desember 2026",
-        "url": "https://www.kehutanan.go.id/",
+        "title": "7 Sorotan dalam Polemik Rencana Pemindahan Badak Jawa",
+        "publisher": "Mongabay Indonesia",
+        "date": "21 November 2026",
+        "url": "https://mongabay.co.id/2026/11/21/7-sorotan-dalam-polemik-rencana-pemindahan-badak-jawa/",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Menjaga Masa Depan Badak Jawa: Belajar dari Dua Dekade Kajian Habitat Kedua",
+        "publisher": "BRIN",
+        "date": "November 2026",
+        "url": "https://www.brin.go.id/news/131554/menjaga-masa-depan-badak-jawa-belajar-dari-dua-dekade-kajian-habitat-kedua",
         "type": "Dokumen Resmi"
       },
       {
-        "title": "Analisis Ilmiah Polemik Relokasi Badak Jawa Pasca COP31",
-        "publisher": "Universitas Airlangga / Mongabay",
-        "date": "November 2026",
-        "url": "https://www.mongabay.co.id/",
-        "type": "Kajian / Masyarakat Sipil"
+        "title": "WWF Soal Relokasi Badak Jawa ke Alas Purwo: Perlu Kajian Ilmiah",
+        "publisher": "Bloomberg Technoz",
+        "date": "17 November 2026",
+        "url": "https://www.bloombergtechnoz.com/detail-news/127977/wwf-soal-relokasi-badak-jawa-ke-alas-purwo-perlu-kajian-ilmiah",
+        "type": "Laporan Berita"
       },
       {
-        "title": "Sikap Penolakan WALHI terhadap Wacana Translokasi Badak Jawa",
-        "publisher": "WALHI",
-        "date": "November 2026",
-        "url": "https://www.walhi.or.id/",
-        "type": "Kajian / Masyarakat Sipil"
+        "title": "Membangun Populasi Kedua, Jalan Panjang Menyelamatkan Badak Jawa",
+        "publisher": "Kompas.com",
+        "date": "17 November 2026",
+        "url": "https://nasional.kompas.com/read/2026/11/17/17353741/membangun-populasi-kedua-jalan-panjang-menyelamatkan-badak-jawa",
+        "type": "Laporan Berita"
       }
     ]
   },
   {
     "id": "event-12",
-    "slug": "desember-2026-rupiah-tertekan-harapan-ikut-dipertaruhkan",
+    "slug": "desember-2026-rupiah-di-titik-nadir",
     "monthIndex": 12,
     "monthName": "Desember",
     "monthShort": "DES",
     "year": 2026,
-    "title": "Rupiah Tertekan, Harapan Ikut Dipertaruhkan",
-    "questionMark": "Saat nilai tukar rupiah menutup tahun di kisaran Rp18.400â€“Rp18.500 per dolar AS, bagaimana menjaga kepercayaan pasar sekaligus harapan hidup warga biasa menuju 2027?",
-    "location": "Jakarta (Bank Indonesia & Pasar Keuangan) â€¢ Nasional",
-    "themeTag": "Moneter, Rupiah & Harapan 2027",
-    "shortIntro": "Menutup 2026, nilai tukar rupiah bergerak tertekan di kisaran Rp18.400â€“Rp18.500 per dolar AS akibat tekanan suku bunga global dan kekhawatiran defisit fiskal, meski pertumbuhan Q3 tercatat 5,47%â€”meninggalkan tanda tanya besar menuju 2027.",
+    "title": "Rupiah di Titik Nadir",
+    "questionMark": "Saat rupiah melemah di kisaran Rp18.400 per dolar AS dan menekan harga bahan baku hingga pangan, bagaimana kebijakan moneter dan fiskal melindungi daya beli warga menuju 2027?",
+    "location": "Jakarta • Nasional",
+    "themeTag": "Moneter & Nilai Tukar",
+    "shortIntro": "Pelemahan rupiah menembus Rp18.400 per dolar AS pada awal Desember menjadi penutup tahun yang menekan biaya impor dan daya beli masyarakat.",
     "leadNarrative": [
-      "Desember 2026 menutup tahun penuh gejolak dengan tekanan berat pada mata uang nasional. Sepanjang kuartal keempat, nilai tukar rupiah menghadapi depresiasi signifikan hingga bergerak di kisaran Rp18.400 sampai Rp18.500 per dolar AS menjelang akhir Desember 2026, menjadikannya salah satu mata uang paling tertekan di kawasan Asia.",
-      "Tekanan tersebut merupakan pertemuan dua arus besar: faktor eksternal berupa kebijakan suku bunga tinggi global (The Fed) serta ketidakpastian geopolitik, dan sentimen domestik menyangkut kekhawatiran pasar terhadap disiplin fiskal serta potensi pelebaran defisit APBN. Di kalangan masyarakat dan pelaku usaha, pelemahan rupiah turut mendorong lonjakan minat pada instrumen tabungan dan deposito valuta asing sebagai langkah lindung nilai.",
-      "Di sisi lain, indikator makro resmi tetap menunjukkan daya tahan tertentu: Kementerian Keuangan melaporkan ekonomi Kuartal III 2026 tumbuh 5,47% (YoY) dan Bank Indonesia mencatat uang beredar luas (M2) November 2026 tumbuh 8,5% (YoY) ditopang kredit perbankan, sembari terus mengoptimalkan bauran kebijakan moneter dan BI-Rate. Jurang antara angka pertumbuhan makro di atas kertas dan rasa cemas warga menghadapi pelemahan rupiah menjadi penutup refleksi 2026 sekaligus gerbang menuju Dinding Opini Publik."
+      "Tekanan nilai tukar yang berlangsung sejak paruh pertama tahun memuncak pada awal Desember 2026. Data Bloomberg mencatat rupiah ditutup di Rp18.425 per dolar AS pada Rabu, 2 Desember, lalu melemah ke Rp18.433 per dolar AS pada Kamis, 3 Desember. Pada 3 Desember yang sama, kurs referensi Jisdor Bank Indonesia menyentuh Rp18.431 per dolar AS, melemah sekitar 10,53 persen dari posisi akhir 2025 sebesar Rp16.675 per dolar AS.",
+      "Bank Indonesia sempat meluruskan kabar simpang siur yang menyebut kurs menembus Rp18.800 pada 4 Desember 2026. Kepala Departemen Pengelolaan Moneter dan Aset Sekuritas BI Erwin Gunawan Hutapea menegaskan rupiah bergerak di kisaran Rp18.400-an. Hingga 21 Desember 2026, data Bloomberg masih menempatkan rupiah di level Rp18.422 per dolar AS.",
+      "Pengamat mata uang PT Traze Andalan Futures Ibrahim Assuaibi menilai pelemahan rupiah berasal dari faktor eksternal dan domestik. Dari luar negeri, dolar AS menguat akibat tensi Timur Tengah dan kenaikan suku bunga The Fed sebesar 25 basis poin ke 4 sampai 4,25 persen pada 9 Desember 2026. Dari dalam negeri, kekhawatiran fiskal serta tingginya permintaan valas korporasi akhir tahun untuk impor dan utang luar negeri ikut menekan kurs. Sebelumnya, BI telah menaikkan BI-Rate 25 basis poin menjadi 6 persen pada November 2026.",
+      "Di tingkat rumah tangga dan usaha, pelemahan kurs berisiko mengerek harga bahan baku impor, mesin, obat-obatan, hingga pakan ternak. Pelaku usaha terimpit pilihan menaikkan harga jual, menekan margin, atau menahan perekrutan. Perlindungan daya beli pun tetap menjadi pekerjaan rumah utama menjelang 2027."
     ],
     "photo": {
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jakarta_Indonesia_Museum-Bank-Indonesia-02.jpg/1280px-Jakarta_Indonesia_Museum-Bank-Indonesia-02.jpg",
-      "caption": "Arsip kontekstual kompleks bersejarah Bank Indonesia di Jakarta. Menutup Desember 2026, stabilisasi nilai tukar rupiah di kisaran Rp18.400â€“Rp18.500/USD menjadi ujian utama bauran kebijakan moneter dan kepercayaan fiskal.",
+      "caption": "Arsip kontekstual kompleks bersejarah Bank Indonesia di Jakarta. Pada Desember 2026, rupiah melemah ke kisaran Rp18.400 per dolar AS di tengah tekanan eksternal dan kekhawatiran fiskal domestik.",
       "catalogCode": "ARSIP-2026-12",
       "source": "Wikimedia Commons",
       "photographer": "CEphoto, Uwe Aranas",
@@ -832,48 +893,55 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "2 Februari 2015",
       "license": "CC BY-SA 3.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY-SA 3.0 ini menampilkan arsip arsitektur Museum Bank Indonesia di Jakarta (2015) sebagai konteks visual laporan tekanan nilai tukar rupiah pada Desember 2026."
+      "transparencyNote": "Foto berlisensi CC BY-SA 3.0 ini menampilkan arsip arsitektur Museum Bank Indonesia di Jakarta (2015) sebagai konteks visual laporan nilai tukar rupiah pada Desember 2026."
     },
     "quotes": [
       {
-        "text": "Bank Indonesia menegaskan terus mengoptimalkan bauran kebijakan moneterâ€”termasuk penyesuaian BI-Rate dan intervensi stabilisasiâ€”untuk menjaga stabilitas nilai tukar rupiah serta mengendalikan inflasi di tengah ketidakpastian global.",
-        "speaker": "Ringkasan Sikap Kebijakan Bank Indonesia",
-        "role": "Rapat Dewan Gubernur Bank Indonesia",
-        "date": "Desember 2026",
-        "sourceLabel": "Bank Indonesia",
-        "sourceUrl": "https://www.bi.go.id/",
+        "text": "Kepala Departemen Pengelolaan Moneter dan Aset Sekuritas BI Erwin Gunawan Hutapea meluruskan kabar simpang siur kurs Rp18.800 dan menegaskan rupiah bergerak di kisaran Rp18.400-an, menyusul kenaikan BI-Rate 25 basis poin menjadi 6 persen pada November 2026.",
+        "speaker": "Erwin Gunawan Hutapea",
+        "role": "Bank Indonesia",
+        "date": "4 Desember 2026",
+        "sourceLabel": "Beritasatu.com",
+        "sourceUrl": "https://www.beritasatu.com/ekonomi/3045922/rupiah-dikabarkan-tembus-rp-18800-bi-masih-aman-di-rp-18400",
         "isSummary": true
       },
       {
-        "text": "Sejumlah analis pasar mencatat bahwa selain faktor suku bunga The Fed, sentimen domestik terkait kredibilitas defisit APBN menjadi variabel penentu apakah tekanan terhadap rupiah dapat mereda di awal 2027.",
-        "speaker": "Catatan Analis Pasar & Media Ekonomi",
-        "role": "Tinjauan Nilai Tukar Akhir Tahun 2026",
+        "text": "Pelemahan rupiah dipicu faktor eksternal berupa penguatan dolar AS akibat tensi Timur Tengah dan kenaikan suku bunga The Fed ke 4–4,25 persen, serta faktor domestik dari kekhawatiran fiskal dan tingginya permintaan valas korporasi akhir tahun.",
+        "speaker": "Ibrahim Assuaibi",
+        "role": "Pengamat Mata Uang PT Traze Andalan Futures",
         "date": "Desember 2026",
-        "sourceLabel": "Republika / Kompas.com",
-        "sourceUrl": "https://www.kompas.com/",
+        "sourceLabel": "Beritasatu.com",
+        "sourceUrl": "https://www.beritasatu.com/ekonomi/3048129/menguji-rupiah-1-cetak-rekor-terlemah-mengapa-terus-tertekan",
         "isSummary": true
       }
     ],
     "references": [
       {
-        "title": "Siaran Pers Bauran Kebijakan Moneter & Perkembangan Uang Beredar M2",
-        "publisher": "Bank Indonesia",
-        "date": "Novemberâ€“Desember 2026",
-        "url": "https://www.bi.go.id/",
-        "type": "Dokumen Resmi"
-      },
-      {
-        "title": "Laporan Realisasi Pertumbuhan Ekonomi Kuartal III 2026",
-        "publisher": "Kementerian Keuangan RI",
-        "date": "Kuartal IV 2026",
-        "url": "https://www.kemenkeu.go.id/",
-        "type": "Dokumen Resmi"
-      },
-      {
-        "title": "Laporan Pergerakan Kurs Rupiah Akhir Desember 2026",
-        "publisher": "Investor.id",
+        "title": "Menguji Rupiah (1): Cetak Rekor Terlemah, Mengapa Terus Tertekan?",
+        "publisher": "Beritasatu.com",
         "date": "Desember 2026",
-        "url": "https://investor.id/",
+        "url": "https://www.beritasatu.com/ekonomi/3048129/menguji-rupiah-1-cetak-rekor-terlemah-mengapa-terus-tertekan",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Rupiah Cetak Rekor Terlemah Terhimpit Kekhawatiran Kondisi Fiskal",
+        "publisher": "Beritasatu.com",
+        "date": "2 Desember 2026",
+        "url": "https://www.beritasatu.com/ekonomi/3045468/rupiah-cetak-rekor-terlemah-terhimpit-kekhawatiran-kondisi-fiskal",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Rupiah Dikabarkan Tembus Rp 18.800, BI: Masih Aman di Rp 18.400",
+        "publisher": "Beritasatu.com",
+        "date": "4 Desember 2026",
+        "url": "https://www.beritasatu.com/ekonomi/3045922/rupiah-dikabarkan-tembus-rp-18800-bi-masih-aman-di-rp-18400",
+        "type": "Laporan Berita"
+      },
+      {
+        "title": "Rupiah Masih Melemah Jadi Rp 18.422 Per Dolar AS pada Senin Siang",
+        "publisher": "Beritasatu.com",
+        "date": "21 Desember 2026",
+        "url": "https://www.beritasatu.com/ekonomi/3050116/rupiah-masih-melemah-jadi-rp-18422-per-dolar-as-pada-senin-siang",
         "type": "Laporan Berita"
       }
     ]
