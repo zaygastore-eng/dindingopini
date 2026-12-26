@@ -36,7 +36,14 @@ const blackletter = UnifrakturMaguntia({
   display: "swap",
 });
 
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Dinding Opini Kastrat — Indonesia 2026 | 12 Bulan. 12 Tanda Tanya.",
   description:
     "Arsip dokumenter interaktif monokrom dan dinding opini tentang 12 peristiwa besar Indonesia sepanjang 2026.",
@@ -46,6 +53,21 @@ export const metadata: Metadata = {
       "12 BULAN. 12 TANDA TANYA. Jelajahi linimasa interaktif 2026 dan tuliskan opini Anda secara bebas.",
     type: "website",
     locale: "id_ID",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Dinding Opini Kastrat — Indonesia 2026",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "DINDING OPINI KASTRAT — INDONESIA 2026",
+    description:
+      "12 BULAN. 12 TANDA TANYA. Jelajahi linimasa interaktif 2026 dan tuliskan opini Anda secara bebas.",
+    images: ["/opengraph-image"],
   },
 };
 
