@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import fs from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import {
   generateOwnerToken,
@@ -27,8 +28,22 @@ interface StoredOpinionEntry extends PublicOpinionEntry {
   ownerToken?: string;
 }
 
-const DATA_DIR = path.join(process.cwd(), "data");
-const DATA_FILE = path.join(DATA_DIR, "opinions.json");
+const LOCAL_DATA_DIR = path.join(process.cwd(), "data");
+const LOCAL_DATA_FILE = path.join(LOCAL_DATA_DIR, "opinions.json");
+const TMP_DATA_DIR = path.join(os.tmpdir(), "dinding-opini-kastrat");
+const TMP_DATA_FILE = path.join(TMP_DATA_DIR, "opinions.json");
+const REDIS_KEY = "dinding_opini_kastrat_entries_v1";
+
+function getRedisConfig(): { url: string; token: string } | null {
+  const url =
+    process.env.KV_REST_API_URL?.trim() ||
+    process.env.UPSTASH_REDIS_REST_URL?.trim();
+  const token =
+    process.env.KV_REST_API_TOKEN?.trim() ||
+    process.env.UPSTASH_REDIS_REST_TOKEN?.trim();
+  if (url && token) return { url: url.replace(/\/+$/, ""), token };
+  return null;
+}
 
 function toPublicEntry(entry: StoredOpinionEntry): PublicOpinionEntry {
   const { ownerToken: _secret, ...publicFields } = entry;
@@ -36,19 +51,79 @@ function toPublicEntry(entry: StoredOpinionEntry): PublicOpinionEntry {
   return publicFields;
 }
 
-async function readOpinions(): Promise<StoredOpinionEntry[]> {
+async function readOpinionsFromFile(
+  filePath: string
+): Promise<StoredOpinionEntry[] | null> {
   try {
-    const raw = await fs.readFile(DATA_FILE, "utf-8");
+    const raw = await fs.readFile(filePath, "utf-8");
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed : [];
   } catch {
-    return [];
+    return null;
   }
 }
 
+async function readOpinions(): Promise<StoredOpinionEntry[]> {
+  // 1. Permanent cloud storage via Upstash / Vercel KV REST API if configured
+  const redis = getRedisConfig();
+  if (redis) {
+    try {
+      const res = await fetch(`${redis.url}/get/${REDIS_KEY}`, {
+        headers: { Authorization: `Bearer ${redis.token}` },
+        cache: "no-store",
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (typeof data?.result === "string") {
+          const parsed = JSON.parse(data.result);
+          if (Array.isArray(parsed)) return parsed;
+        }
+        return [];
+      }
+    } catch {
+      // Fall through to file storage if transient error
+    }
+  }
+
+  // 2. Local project data folder (localhost / VPS) or /tmp fallback (Vercel serverless)
+  const tmpData = await readOpinionsFromFile(TMP_DATA_FILE);
+  if (process.env.VERCEL === "1" && tmpData !== null) {
+    return tmpData;
+  }
+
+  const localData = await readOpinionsFromFile(LOCAL_DATA_FILE);
+  if (localData !== null) return localData;
+
+  return tmpData ?? [];
+}
+
 async function writeOpinions(entries: StoredOpinionEntry[]): Promise<void> {
-  await fs.mkdir(DATA_DIR, { recursive: true });
-  await fs.writeFile(DATA_FILE, JSON.stringify(entries, null, 2), "utf-8");
+  // 1. Permanent cloud storage via Upstash / Vercel KV REST API if configured
+  const redis = getRedisConfig();
+  if (redis) {
+    const res = await fetch(`${redis.url}/set/${REDIS_KEY}`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${redis.token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(JSON.stringify(entries)),
+    });
+    if (!res.ok) {
+      throw new Error(`Redis write failed: ${res.status}`);
+    }
+    return;
+  }
+
+  // 2. Try local project data folder first; if read-only (e.g. Vercel), fall back to /tmp
+  const serialized = JSON.stringify(entries, null, 2);
+  try {
+    await fs.mkdir(LOCAL_DATA_DIR, { recursive: true });
+    await fs.writeFile(LOCAL_DATA_FILE, serialized, "utf-8");
+  } catch {
+    await fs.mkdir(TMP_DATA_DIR, { recursive: true });
+    await fs.writeFile(TMP_DATA_FILE, serialized, "utf-8");
+  }
 }
 
 function canModifyEntry(
