@@ -51,11 +51,12 @@ export const metadata: Metadata = {
     title: "DINDING OPINI KASTRAT — INDONESIA 2026",
     description:
       "12 BULAN. 12 TANDA TANYA. Jelajahi linimasa interaktif 2026 dan tuliskan opini Anda secara bebas.",
+    url: "/",
     type: "website",
     locale: "id_ID",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Dinding Opini Kastrat — Indonesia 2026",
@@ -67,7 +68,7 @@ export const metadata: Metadata = {
     title: "DINDING OPINI KASTRAT — INDONESIA 2026",
     description:
       "12 BULAN. 12 TANDA TANYA. Jelajahi linimasa interaktif 2026 dan tuliskan opini Anda secara bebas.",
-    images: ["/opengraph-image"],
+    images: ["/og-image.png"],
   },
 };
 
