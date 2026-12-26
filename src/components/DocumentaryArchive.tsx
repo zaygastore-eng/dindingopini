@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect, useCallback } from "react";
-import gsap from "gsap";
+import dynamic from "next/dynamic";
 import {
   ChevronLeft,
   ChevronRight,
@@ -13,7 +13,11 @@ import {
   ExternalLink,
 } from "lucide-react";
 import type { DocumentaryEvent } from "@/types/documentary";
-import { EventStoryModal } from "./EventStoryModal";
+
+const EventStoryModal = dynamic(
+  () => import("./EventStoryModal").then((m) => m.EventStoryModal),
+  { ssr: false }
+);
 
 interface DocumentaryArchiveProps {
   events: DocumentaryEvent[];
@@ -33,7 +37,6 @@ export function DocumentaryArchive({ events }: DocumentaryArchiveProps) {
   const [heroImgError, setHeroImgError] = useState(false);
 
   const trackRef = useRef<HTMLDivElement>(null);
-  const overlayRef = useRef<HTMLDivElement>(null);
 
   const pointerDownRef = useRef(false);
   const startXRef = useRef(0);
@@ -50,30 +53,6 @@ export function DocumentaryArchive({ events }: DocumentaryArchiveProps) {
   useEffect(() => {
     setHeroImgError(false);
   }, [activeEvent.id]);
-
-  useEffect(() => {
-    const prefersReduced =
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced || !overlayRef.current) return;
-
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        ".stage-fade",
-        { opacity: 0, y: 10 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.42,
-          stagger: 0.05,
-          ease: "power2.out",
-          clearProps: "transform,opacity",
-        }
-      );
-    }, overlayRef);
-
-    return () => ctx.revert();
-  }, [selectedIndex]);
 
   const centerMonthInTrack = useCallback(
     (index: number) => {
@@ -300,7 +279,10 @@ export function DocumentaryArchive({ events }: DocumentaryArchiveProps) {
 
               {/* Editorial Overlay Content: bottom-anchored on mobile for clean readability, right-side on desktop */}
               <div className="relative z-10 flex h-full items-end justify-start px-4 pb-11 md:items-center md:justify-end md:px-16 md:pb-0 lg:px-20">
-                <div ref={overlayRef} className="w-full max-w-[460px] text-left">
+                <div
+                  key={activeEvent.id}
+                  className="w-full max-w-[460px] text-left"
+                >
                   <p className="stage-fade font-condensed text-[11px] tracking-[0.22em] text-neutral-300 uppercase sm:text-xs">
                     {activeEvent.monthName} 2026 • {activeEvent.themeTag}
                   </p>
@@ -571,14 +553,16 @@ export function DocumentaryArchive({ events }: DocumentaryArchiveProps) {
         )}
       </div>
 
-      {/* In-Page Newspaper Broadsheet Modal */}
-      <EventStoryModal
-        event={modalOpen ? activeEvent : null}
-        prevEvent={prevEvent}
-        nextEvent={nextEvent}
-        onClose={() => setModalOpen(false)}
-        onSelectEvent={(idx) => selectMonth(idx)}
-      />
+      {/* In-Page Newspaper Broadsheet Modal (lazy-loaded only when opened) */}
+      {modalOpen && (
+        <EventStoryModal
+          event={activeEvent}
+          prevEvent={prevEvent}
+          nextEvent={nextEvent}
+          onClose={() => setModalOpen(false)}
+          onSelectEvent={(idx) => selectMonth(idx)}
+        />
+      )}
     </section>
   );
 }

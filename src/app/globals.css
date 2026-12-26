@@ -58,6 +58,28 @@ body {
   filter: grayscale(100%) contrast(1.12) brightness(0.95);
 }
 
+/* Lightweight pure-CSS stage fade animation (replaces GSAP JS bundle) */
+@keyframes stageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stage-fade {
+  animation: stageFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage-fade {
+    animation: none;
+  }
+}
+
 /* Subtle dark photographic grid for timeline canvas */
 .timeline-grid-bg {
   background-image: linear-gradient(
