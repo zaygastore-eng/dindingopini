@@ -1,4 +1,4 @@
-import type { DocumentaryEvent } from "@/types/documentary";
+﻿import type { DocumentaryEvent } from "@/types/documentary";
 
 export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
   {
@@ -10,17 +10,17 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "year": 2026,
     "title": "Diplomasi Berjalan, Bencana Belum Usai",
     "questionMark": "Ketika panggung diplomasi internasional bergerak cepat, seberapa tuntas negara menyelesaikan darurat bencana yang menghantam warganya sendiri?",
-    "location": "Jakarta, Pulau Jawa, Sumatra • London & Davos",
+    "location": "Jakarta, Pulau Jawa, Sumatra â€¢ London & Davos",
     "themeTag": "Diplomasi & Bencana",
     "shortIntro": "Awal 2026 dibuka oleh kontras antara lawatan strategis Presiden Prabowo Subianto ke Inggris dan World Economic Forum di Davos dengan dominasi banjir, tanggul jebol, dan sisa pemulihan bencana di berbagai wilayah Indonesia.",
     "leadNarrative": [
-      "Januari 2026 memperlihatkan dua wajah Indonesia yang berlangsung serempak. Di panggung internasional, Presiden Prabowo Subianto bertolak ke Inggris dan Swiss sejak 18 Januari 2026 untuk pertemuan bilateral dengan Perdana Menteri Keir Starmer dan Raja Charles III, sebelum menyampaikan pidato kunci di World Economic Forum (WEF) Davos pada 19–23 Januari 2026 serta menandatangani piagam Board of Peace pada 22 Januari 2026.",
-      "Di saat yang sama, jutaan warga di dalam negeri masih menghadapi puncak bencana hidrometeorologi basah. Badan Nasional Penanggulangan Bencana (BNPB) mencatat ratusan kejadian bencana alam sepanjang awal tahun, didominasi banjir, cuaca ekstrem, dan tanah longsor di Pulau Jawa—termasuk DKI Jakarta, Jawa Barat (tanggul Kali Citarum di Bekasi), Jawa Tengah, dan Jawa Timur—sementara wilayah Sumatra masih memulihkan diri dari dampak banjir bandang akhir 2025.",
+      "Januari 2026 memperlihatkan dua wajah Indonesia yang berlangsung serempak. Di panggung internasional, Presiden Prabowo Subianto bertolak ke Inggris dan Swiss sejak 18 Januari 2026 untuk pertemuan bilateral dengan Perdana Menteri Keir Starmer dan Raja Charles III, sebelum menyampaikan pidato kunci di World Economic Forum (WEF) Davos pada 19â€“23 Januari 2026 serta menandatangani piagam Board of Peace pada 22 Januari 2026.",
+      "Di saat yang sama, jutaan warga di dalam negeri masih menghadapi puncak bencana hidrometeorologi basah. Badan Nasional Penanggulangan Bencana (BNPB) mencatat ratusan kejadian bencana alam sepanjang awal tahun, didominasi banjir, cuaca ekstrem, dan tanah longsor di Pulau Jawaâ€”termasuk DKI Jakarta, Jawa Barat (tanggul Kali Citarum di Bekasi), Jawa Tengah, dan Jawa Timurâ€”sementara wilayah Sumatra masih memulihkan diri dari dampak banjir bandang akhir 2025.",
       "Bagi publik, kehadiran aktif Indonesia di forum ekonomi dan perdamaian dunia memunculkan perdebatan proporsionalitas: sejauh mana agenda diplomasi global berjalan beriringan dengan urgensi mitigasi cuaca ekstrem dan pemulihan cepat bagi korban bencana di dalam negeri."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bangunan_hancur_akibat_banjir_di_Sumbar_091225.jpg",
-      "caption": "Dokumentasi resmi BNPB mengenai bangunan yang rusak akibat banjir siklon Senyar di Sumatra Barat—bagian dari rangkaian kerusakan bencana hidrometeorologi yang proses pemulihannya masih berlangsung memasuki awal 2026.",
+      "caption": "Dokumentasi resmi BNPB mengenai bangunan yang rusak akibat banjir siklon Senyar di Sumatra Baratâ€”bagian dari rangkaian kerusakan bencana hidrometeorologi yang proses pemulihannya masih berlangsung memasuki awal 2026.",
       "catalogCode": "ARSIP-2026-01",
       "source": "BNPB via Wikimedia Commons",
       "photographer": "Badan Nasional Penanggulangan Bencana (BNPB)",
@@ -89,11 +89,11 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "leadNarrative": [
       "Februari 2026 menandai fase transisi yang tidak mudah bagi ribuan keluarga korban banjir bandang dan tanah longsor di wilayah Sumatra, termasuk Aceh dan Tapanuli Tengah. Meski BNPB melaporkan penurunan jumlah pengungsi dibandingkan puncak bencana akhir 2025, puluhan ribu warga masih bertahan di tenda pengungsian, rumah ibadah, atau menumpang secara mandiri di rumah kerabat.",
       "Pemerintah menyalurkan skema Dana Tunggu Hunian (DTH) dan mempercepat pembangunan hunian sementara (huntara). Namun di lapangan, terputusnya jembatan dan jalan yang tertimbun lumpur membuat distribusi logistik sempat tertahan di sejumlah titik terisolasi, memicu kritik dari warga, mahasiswa, serta anggota DPR yang menuntut pemangkasan hambatan birokrasi bantuan.",
-      "Di waktu bersamaan, BMKG mengeluarkan peringatan dini banjir pesisir (rob) di berbagai kawasan pesisir akibat fase bulan baru, sementara banjir baru kembali melanda wilayah Jawa seperti Semarang, Grobogan, dan Ciamis—memperlihatkan ketergantungan tinggi masyarakat pada upaya swadaya dan relawan kemanusiaan."
+      "Di waktu bersamaan, BMKG mengeluarkan peringatan dini banjir pesisir (rob) di berbagai kawasan pesisir akibat fase bulan baru, sementara banjir baru kembali melanda wilayah Jawa seperti Semarang, Grobogan, dan Ciamisâ€”memperlihatkan ketergantungan tinggi masyarakat pada upaya swadaya dan relawan kemanusiaan."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Flood_in_Southeast_Aceh_Regency%2C_Sumatra.jpg",
-      "caption": "Dokumentasi resmi BNPB mengenai banjir besar di Kabupaten Aceh Tenggara, Sumatra—bencana yang menyisakan proses pemulihan panjang, pengungsian, dan tantangan akses logistik hingga Februari 2026.",
+      "caption": "Dokumentasi resmi BNPB mengenai banjir besar di Kabupaten Aceh Tenggara, Sumatraâ€”bencana yang menyisakan proses pemulihan panjang, pengungsian, dan tantangan akses logistik hingga Februari 2026.",
       "catalogCode": "ARSIP-2026-02",
       "source": "BNPB via Wikimedia Commons",
       "photographer": "Badan Nasional Penanggulangan Bencana (BNPB)",
@@ -166,16 +166,16 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     ],
     "photo": {
       "imageUrl": "/images/maret-2026-andrie-yunus.png",
-      "caption": "Poster solidaritas #KamiBersamaAndrieYunus (Greenpeace / © JejakRekam) yang mencuat pada Maret 2026 sebagai simbol dukungan publik bagi aktivis dan pembela HAM di tengah sorotan penyempitan ruang kritik.",
+      "caption": "Poster solidaritas #KamiBersamaAndrieYunus (Greenpeace / Â© JejakRekam) yang mencuat pada Maret 2026 sebagai simbol dukungan publik bagi aktivis dan pembela HAM di tengah sorotan penyempitan ruang kritik.",
       "catalogCode": "ARSIP-2026-03",
       "source": "Greenpeace Indonesia / JejakRekam",
-      "photographer": "Greenpeace / © JejakRekam",
+      "photographer": "Greenpeace / Â© JejakRekam",
       "originalUrl": "https://share.google/K15NO6cU64doNsZka",
       "date": "Maret 2026",
       "license": "Dokumentasi Kampanye Publik (Diunggah Kontributor)",
       "mediaStatus": "event-2026-open",
       "fitMode": "contain",
-      "transparencyNote": "Materi visual kampanye solidaritas publik #KamiBersamaAndrieYunus (Greenpeace / © JejakRekam) yang disediakan untuk edisi Maret 2026 dan ditampilkan dalam format monokrom."
+      "transparencyNote": "Materi visual kampanye solidaritas publik #KamiBersamaAndrieYunus (Greenpeace / Â© JejakRekam) yang disediakan untuk edisi Maret 2026 dan ditampilkan dalam format monokrom."
     },
     "quotes": [
       {
@@ -230,16 +230,16 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "year": 2026,
     "title": "Gejolak Dunia, Beban Sampai ke Dalam Negeri",
     "questionMark": "Saat konflik Timur Tengah mendorong minyak dunia melampaui USD 117 per barel, sampai kapan APBN dan dompet rumah tangga sanggup menjadi peredam kejut?",
-    "location": "Jakarta • Dampak Global Timur Tengah & Selat Hormuz",
+    "location": "Jakarta â€¢ Dampak Global Timur Tengah & Selat Hormuz",
     "themeTag": "Energi, Geopolitik & Inflasi",
-    "shortIntro": "Eskalasi konflik di Timur Tengah dan ancaman gangguan jalur Selat Hormuz melambungkan rata-rata ICP April 2026 hingga USD 117,31 per barel—jauh di atas asumsi APBN—memicu penyesuaian BBM nonsubsidi dan tekanan biaya hidup.",
+    "shortIntro": "Eskalasi konflik di Timur Tengah dan ancaman gangguan jalur Selat Hormuz melambungkan rata-rata ICP April 2026 hingga USD 117,31 per barelâ€”jauh di atas asumsi APBNâ€”memicu penyesuaian BBM nonsubsidi dan tekanan biaya hidup.",
     "leadNarrative": [
       "April 2026 menjadi bukti nyata betapa cepat gejolak geopolitik global merambat ke meja makan masyarakat Indonesia. Memanasnya eskalasi konflik di Timur Tengah yang melibatkan Amerika Serikat, Israel, dan Iran memicu ancaman penutupan jalur energi vital Selat Hormuz dan mengguncang pasokan minyak dunia.",
-      "Berdasarkan catatan Kementerian ESDM, rata-rata harga minyak mentah Indonesia atau Indonesian Crude Price (ICP) pada April 2026 melonjak tajam hingga USD 117,31 per barel—melampaui asumsi awal APBN yang berada di kisaran USD 70 per barel. Pemerintah memilih menahan harga BBM bersubsidi (Pertalite Rp10.000/liter dan Biosolar Rp6.800/liter) guna melindungi daya beli, namun harga BBM nonsubsidi seperti Pertamax Turbo, Dexlite, dan Pertamina Dex mengalami penyesuaian signifikan pada pertengahan April.",
+      "Berdasarkan catatan Kementerian ESDM, rata-rata harga minyak mentah Indonesia atau Indonesian Crude Price (ICP) pada April 2026 melonjak tajam hingga USD 117,31 per barelâ€”melampaui asumsi awal APBN yang berada di kisaran USD 70 per barel. Pemerintah memilih menahan harga BBM bersubsidi (Pertalite Rp10.000/liter dan Biosolar Rp6.800/liter) guna melindungi daya beli, namun harga BBM nonsubsidi seperti Pertamax Turbo, Dexlite, dan Pertamina Dex mengalami penyesuaian signifikan pada pertengahan April.",
       "Kombinasi lonjakan energi global dan pelemahan nilai tukar rupiah memunculkan ancaman inflasi impor (imported inflation). Ongkos logistik dan harga kebutuhan pokok merangkak naik, sementara pemerintah dan DPR menghadapi dilema berat akibat membengkaknya kebutuhan anggaran subsidi energi agar defisit fiskal tetap terkendali."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg/800px-Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg/1280px-Benoa_Bali_Indonesia-Petamina-tank-truck-01.jpg",
       "caption": "Arsip kontekstual distribusi energi nasional: truk tangki bahan bakar Pertamina di Pelabuhan Benoa. Pada April 2026, lonjakan ICP hingga USD 117,31/barel memicu penyesuaian tajam harga BBM nonsubsidi dan tekanan subsidi energi.",
       "catalogCode": "ARSIP-2026-04",
       "source": "Wikimedia Commons",
@@ -303,7 +303,7 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "year": 2026,
     "title": "Program Besar, Prioritas Dipertanyakan",
     "questionMark": "Di tengah tekanan fiskal dan efisiensi belanja negara, apakah skala program mercusuar berjalan sepadan dengan daya tahan APBN dan kebutuhan dasar warga?",
-    "location": "Jakarta • DPR RI, Kemenkeu & Daerah Pelaksana",
+    "location": "Jakarta â€¢ DPR RI, Kemenkeu & Daerah Pelaksana",
     "themeTag": "APBN, MBG & Danantara",
     "shortIntro": "Diawali aksi Hari Buruh 1 Mei 2026 di depan Gedung DPR RI, sepanjang Mei diskursus publik memusat pada efisiensi APBN, besarnya realisasi program Makan Bergizi Gratis (MBG), serta peran investasi strategis Danantara.",
     "leadNarrative": [
@@ -381,11 +381,11 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "shortIntro": "Akumulasi tekanan pelemahan rupiah, lonjakan BBM nonsubsidi pada 10 Juni, dan kritik tata kelola anggaran memicu gelombang demonstrasi besar mahasiswa bertajuk 'Reformasi Jilid 2' di Jakarta dan berbagai daerah sepanjang Juni 2026.",
     "leadNarrative": [
       "Juni 2026 menjadi titik didih keresahan publik pada paruh pertama tahun. Diawali aksi BEM SI Jawa Tengah di depan Kantor Perwakilan Bank Indonesia di Semarang pada 5 Juni 2026 dengan spanduk 'RIP Rupiah Sekarat' dan ultimatum 18 hari, ketegangan meluas cepat setelah kenaikan tajam harga BBM nonsubsidi diumumkan pada 10 Juni 2026.",
-      "Puncaknya, pada 12 Juni 2026, demonstrasi berskala nasional yang dimotori BEM UI dan aliansi mahasiswa digelar di Jakarta (kawasan Bundaran HI, Patung Kuda, hingga DPR/MPR) dengan gaung 'Reformasi Jilid 2'. Aksi serupa bergulir ke Bandung, Solo, Palembang (Sumatra Selatan), Surabaya, hingga Bengkulu pada 11–17 Juni dan akhir bulan, sebagian diwarnai gesekan dan penangkapan peserta aksi.",
+      "Puncaknya, pada 12 Juni 2026, demonstrasi berskala nasional yang dimotori BEM UI dan aliansi mahasiswa digelar di Jakarta (kawasan Bundaran HI, Patung Kuda, hingga DPR/MPR) dengan gaung 'Reformasi Jilid 2'. Aksi serupa bergulir ke Bandung, Solo, Palembang (Sumatra Selatan), Surabaya, hingga Bengkulu pada 11â€“17 Juni dan akhir bulan, sebagian diwarnai gesekan dan penangkapan peserta aksi.",
       "Lima tuntutan pokok yang diusung demonstran mencakup penghentian pemborosan APBN, penurunan harga kebutuhan pokok dan BBM, penghentian program MBG serta proyek Koperasi Desa Merah Putih yang dinilai salah alokasi, penghentian militerisme di ranah sipil, serta desakan langkah korektif nyata dari Presiden Prabowo Subianto. Di sisi lain, Kapolri Jenderal Listyo Sigit Prabowo mengimbau agar penyampaian aspirasi berlangsung tertib dan konstruktif."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/15_June_2026_student_protest_in_Southern_Sumatra.jpg/800px-15_June_2026_student_protest_in_Southern_Sumatra.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/15_June_2026_student_protest_in_Southern_Sumatra.jpg/1280px-15_June_2026_student_protest_in_Southern_Sumatra.jpg",
       "caption": "Dokumentasi langsung gelombang unjuk rasa mahasiswa pada 15 Juni 2026 di depan Gedung DPRD Sumatera Selatan, bagian dari rangkaian protes nasional Juni 2026.",
       "catalogCode": "ARSIP-2026-06",
       "source": "Dokumentasi Polda Sumsel via Wikimedia Commons",
@@ -454,11 +454,11 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "shortIntro": "Memasuki paruh kedua 2026, gelombang kasus keracunan makanan pada penerima manfaat program Makan Bergizi Gratis (MBG) memicu desakan audit total dapur, rantai pasok, dan kepatuhan SOP Satuan Pelayanan Pemenuhan Gizi (SPPG).",
     "leadNarrative": [
       "Program Makan Bergizi Gratis (MBG) dirancang sebagai investasi jangka panjang bagi kesehatan dan kualitas sumber daya manusia anak Indonesia. Namun memasuki Juli hingga September 2026, perhatian publik bergeser tajam ke persoalan keselamatan pangan menyusul berulangnya insiden keracunan massal di sejumlah sekolah penerima manfaat.",
-      "Pemantauan organisasi masyarakat sipil seperti Indonesia Corruption Watch (ICW), Jaringan Pemantau Pendidikan Indonesia (JPPI), serta ELSAM menyoroti besarnya dampak kasus ini. ICW mencatat sekitar 1.742 korban keracunan hanya pada rentang Juli–September 2026, sementara catatan akumulatif nasional sejak awal program disebut melampaui puluhan ribu anak.",
+      "Pemantauan organisasi masyarakat sipil seperti Indonesia Corruption Watch (ICW), Jaringan Pemantau Pendidikan Indonesia (JPPI), serta ELSAM menyoroti besarnya dampak kasus ini. ICW mencatat sekitar 1.742 korban keracunan hanya pada rentang Juliâ€“September 2026, sementara catatan akumulatif nasional sejak awal program disebut melampaui puluhan ribu anak.",
       "Sorotan tajam mengarah pada kualitas bahan baku, higienitas dapur umum, jeda waktu antara memasak dan konsumsi, serta pengawasan Satuan Pelayanan Pemenuhan Gizi (SPPG). Merespons kritik publik, Kepala Badan Gizi Nasional (BGN) Sudaryono menyatakan pengetatan inspeksi mendadak, evaluasi menyeluruh rantai distribusi, dan perbaikan kepatuhan SOP di daerah."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ompreng_Makan_Bergizi_Gratis.jpg/800px-Ompreng_Makan_Bergizi_Gratis.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ompreng_Makan_Bergizi_Gratis.jpg/1280px-Ompreng_Makan_Bergizi_Gratis.jpg",
       "caption": "Arsip kontekstual wadah makanan (ompreng) program Makan Bergizi Gratis di salah satu SMP di Kota Yogyakarta (September 2025). Pada triwulan ketiga 2026, keamanan pangan dan higienitas rantai distribusi MBG menjadi sorotan utama nasional.",
       "catalogCode": "ARSIP-2026-07",
       "source": "Wikimedia Commons",
@@ -467,14 +467,14 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "8 September 2025",
       "license": "CC BY-SA 4.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY-SA 4.0 ini merupakan dokumentasi asli ompreng MBG (September 2025) yang dipakai sebagai konteks visual liputan evaluasi keamanan pangan MBG pada Juli–September 2026."
+      "transparencyNote": "Foto berlisensi CC BY-SA 4.0 ini merupakan dokumentasi asli ompreng MBG (September 2025) yang dipakai sebagai konteks visual liputan evaluasi keamanan pangan MBG pada Juliâ€“September 2026."
     },
     "quotes": [
       {
         "text": "Indonesia Corruption Watch (ICW), JPPI, dan ELSAM mendesak evaluasi menyeluruh terhadap tata kelola dapur, rantai pasok bahan makanan, serta kepatuhan SOP SPPG guna menjamin keselamatan dan hak anak.",
         "speaker": "Koalisi Pemantau Pendidikan & Masyarakat Sipil (ICW, JPPI, ELSAM)",
         "role": "Pemantauan Program MBG Triwulan III 2026",
-        "date": "Juli–September 2026",
+        "date": "Juliâ€“September 2026",
         "sourceLabel": "ELSAM & IDN Times",
         "sourceUrl": "https://elsam.or.id/",
         "isSummary": true
@@ -524,14 +524,14 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "questionMark": "Saat hampir 900 ribu hektare lahan mulai terbakar pada puncak kemarau Agustus 2026, mengapa pencegahan di lahan gambut kembali kecolongan?",
     "location": "Kalimantan Barat, Kalimantan Tengah, Kalimantan Timur & Sumatra",
     "themeTag": "Krisis Ekologi & Karhutla",
-    "shortIntro": "Kemarau panjang yang diperparah anomali iklim El Nino memicu lonjakan drastis titik panas di Kalimantan dan Sumatra sepanjang Agustus 2026—membakar hampir 900.000 hektare lahan dan menyelimuti permukiman dengan kabut asap berbahaya.",
+    "shortIntro": "Kemarau panjang yang diperparah anomali iklim El Nino memicu lonjakan drastis titik panas di Kalimantan dan Sumatra sepanjang Agustus 2026â€”membakar hampir 900.000 hektare lahan dan menyelimuti permukiman dengan kabut asap berbahaya.",
     "leadNarrative": [
       "Agustus 2026 menandai eskalasi serius kebakaran hutan dan lahan (karhutla) di Indonesia. Musim kemarau ekstrem yang diperkuat anomali iklim El Nino membuat lahan gambut dan tutupan hutan di Kalimantan serta Sumatra menjadi sangat mudah terbakar, dengan sebaran titik panas (hotspot) meningkat tajam dari pekan ke pekan.",
-      "Data pemantauan awal menunjukkan akumulasi luas lahan terbakar pada periode Agustus telah mendekati kisaran 900.000 hektare, dengan enam provinsi ditetapkan sebagai wilayah prioritas penanganan oleh BNPB dan Kementerian Kehutanan: Riau, Jambi, Sumatera Selatan, Kalimantan Barat, Kalimantan Tengah, dan Kalimantan Selatan—serta kabut asap pekat yang turut menyelimuti Berau di Kalimantan Timur dan Kayong Utara di Kalimantan Barat.",
+      "Data pemantauan awal menunjukkan akumulasi luas lahan terbakar pada periode Agustus telah mendekati kisaran 900.000 hektare, dengan enam provinsi ditetapkan sebagai wilayah prioritas penanganan oleh BNPB dan Kementerian Kehutanan: Riau, Jambi, Sumatera Selatan, Kalimantan Barat, Kalimantan Tengah, dan Kalimantan Selatanâ€”serta kabut asap pekat yang turut menyelimuti Berau di Kalimantan Timur dan Kayong Utara di Kalimantan Barat.",
       "Dampaknya langsung terasa pada kehidupan sehari-hari warga. Kualitas udara memburuk, suhu meningkat, ancaman infeksi saluran pernapasan akut (ISPA) meluas, dan aktivitas sekolah di wilayah terdampak kabut asap mulai dialihkan ke pembelajaran jarak jauh atau diliburkan. Pada 22 Agustus 2026, Presiden Prabowo Subianto turun langsung meninjau kesiapan penanganan karhutla di Kalimantan Barat."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Forest_Fire_in_Berau.jpg/800px-Forest_Fire_in_Berau.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Forest_Fire_in_Berau.jpg/1280px-Forest_Fire_in_Berau.jpg",
       "caption": "Dokumentasi langsung kebakaran hutan dan kabut asap di Berau, Kalimantan Timur pada 19 Agustus 2026 yang mencemari udara dan mengancam kesehatan warga.",
       "catalogCode": "ARSIP-2026-08",
       "source": "Wikimedia Commons",
@@ -556,7 +556,7 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
         "text": "Pemerintah melalui kanal pemeriksaan fakta membantah hoaks media sosial yang mengeklaim anggaran MBG nasional dihentikan untuk pemadaman karhutla; penyesuaian penyaluran hanya berlaku sementara di sekolah yang diliburkan akibat asap.",
         "speaker": "Klarifikasi Resmi Pemerintah & BGN",
         "role": "Penanganan Disinformasi Karhutla & MBG",
-        "date": "Agustus–September 2026",
+        "date": "Agustusâ€“September 2026",
         "sourceLabel": "Komdigi & Detikcom",
         "sourceUrl": "https://www.komdigi.go.id/",
         "isSummary": true
@@ -597,14 +597,14 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "questionMark": "Ketika luas lahan terbakar menembus 1,9 juta hektare dan asap melintas batas negara, sejauh mana penegakan hukum menyentuh kawasan konsesi?",
     "location": "Kalimantan Barat, Sumatra Selatan, Kalimantan Tengah & Regional",
     "themeTag": "Darurat Asap & Konsesi Lahan",
-    "shortIntro": "Menjelang akhir September 2026, akumulasi lahan terbakar melonjak menembus 1,91–1,92 juta hektare; kabut asap pekat melumpuhkan ribuan jadwal penerbangan dan melintas hingga negara tetangga, sementara WALHI menyoroti titik api di kawasan konsesi.",
+    "shortIntro": "Menjelang akhir September 2026, akumulasi lahan terbakar melonjak menembus 1,91â€“1,92 juta hektare; kabut asap pekat melumpuhkan ribuan jadwal penerbangan dan melintas hingga negara tetangga, sementara WALHI menyoroti titik api di kawasan konsesi.",
     "leadNarrative": [
       "Alih-alih mereda, krisis karhutla mencapai skala yang jauh lebih mengkhawatirkan sepanjang September 2026. Berdasarkan pemantauan Nusantara Atlas dan laporan berbagai instansi terkait, akumulasi luas lahan terbakar di Indonesia melonjak drastis hingga menembus 1,91 hingga 1,92 juta hektare menjelang akhir bulan.",
       "Kalimantan Barat mencatatkan indikasi luas lahan terbakar sangat tinggi pada awal hingga pertengahan September, sebelum episentrum kebakaran turut meluas hebat ke Sumatera Selatan, Kalimantan Tengah, dan sebagian Kalimantan Timur. Kabut asap pekat tidak hanya mengganggu kesehatan dan menunda ratusan hingga ribuan penerbangan domestik, tetapi juga terdeteksi melintas batas hingga ke Malaysia dan Singapura (dengan indeks kualitas udara di Kuala Lumpur sempat menyentuh AQI 200 pada 18 September 2026).",
       "Presiden Prabowo Subianto menggelar rapat terbatas khusus pada September 2026 untuk mempercepat pemadaman melalui Operasi Modifikasi Cuaca (OMC) maraton, puluhan armada water bombing, dan puluhan ribu personel satgas darat. Namun di sisi hulu, organisasi lingkungan seperti WALHI menyoroti bahwa banyak titik panas berada di dalam kawasan konsesi korporasi (HGU dan PBPH), sehingga penegakan hukum dinilai belum menyentuh akar persoalan."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Haze_in_Kuala_Lumpur_%28September_2026%2C_AQI_200%29.jpg/800px-Haze_in_Kuala_Lumpur_%28September_2026%2C_AQI_200%29.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Haze_in_Kuala_Lumpur_%28September_2026%2C_AQI_200%29.jpg/1280px-Haze_in_Kuala_Lumpur_%28September_2026%2C_AQI_200%29.jpg",
       "caption": "Kabut asap lintas batas pada 18 September 2026 yang menyelimuti kawasan regional hingga Kuala Lumpur (AQI 200) akibat puncak kebakaran hutan dan lahan Indonesia September 2026.",
       "catalogCode": "ARSIP-2026-09",
       "source": "Wikimedia Commons",
@@ -670,15 +670,15 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "questionMark": "Di saat warga menghirup asap pekat dan angka ISPA meningkat, standar empati dan akuntabilitas apa yang layak dituntut dari para pemimpin publik?",
     "location": "Jakarta (Istana Merdeka), Kalimantan Tengah (Tanjung Puting) & Sumatra",
     "themeTag": "Kepemimpinan & Krisis Asap",
-    "shortIntro": "Saat asap karhutla belum juga reda hingga Oktober 2026—termasuk mengancam Taman Nasional Tanjung Puting—Presiden memimpin ratas berulang dan mengerahkan Hercules, sementara sejumlah kepala daerah menuai kritik keras publik atas krisis empati.",
+    "shortIntro": "Saat asap karhutla belum juga reda hingga Oktober 2026â€”termasuk mengancam Taman Nasional Tanjung Putingâ€”Presiden memimpin ratas berulang dan mengerahkan Hercules, sementara sejumlah kepala daerah menuai kritik keras publik atas krisis empati.",
     "leadNarrative": [
       "Memasuki Oktober 2026, kabut asap masih menyelimuti banyak wilayah Kalimantan dan Sumatra, mendorong lonjakan kasus Infeksi Saluran Pernapasan Akut (ISPA), mengganggu sekolah dan penerbangan, serta mengancam kawasan konservasi penting seperti Taman Nasional Tanjung Puting di Kalimantan Tengah.",
-      "Di tingkat pusat, Presiden Prabowo Subianto memimpin rapat terbatas secara berkala di Istana Merdeka—tercatat pada 12 dan 19 Oktober 2026—untuk mengoordinasikan pengerahan armada udara termasuk pesawat Hercules guna penyemaian dry ice modifikasi cuaca, penguatan satgas darat TNI-Polri, serta rencana penguatan kapasitas polisi hutan. Kemendagri juga mendesak pemerintah daerah memaksimalkan anggaran Belanja Tidak Terduga (BTT).",
+      "Di tingkat pusat, Presiden Prabowo Subianto memimpin rapat terbatas secara berkala di Istana Merdekaâ€”tercatat pada 12 dan 19 Oktober 2026â€”untuk mengoordinasikan pengerahan armada udara termasuk pesawat Hercules guna penyemaian dry ice modifikasi cuaca, penguatan satgas darat TNI-Polri, serta rencana penguatan kapasitas polisi hutan. Kemendagri juga mendesak pemerintah daerah memaksimalkan anggaran Belanja Tidak Terduga (BTT).",
       "Namun di ruang publik dan media sosial, sorotan tajam justru mengarah pada sikap sejumlah kepala daerah di wilayah terdampak kabut asap. Pernyataan pejabat yang dinilai kurang peka terhadap penderitaan warga, agenda perjalanan dinas/luar negeri di tengah darurat asap, hingga perdebatan panas dengan mahasiswa memantik krisis kepercayaan. Komisi IV DPR RI pun mendesak adanya target waktu dan indikator keberhasilan pemadaman yang terukur."
     ],
     "photo": {
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Asap_kebakaran_hutan_Kalimantan_yang_menyebar_ke_langit_Jakarta.jpg",
-      "caption": "Penampakan sebaran asap pekat kebakaran hutan Kalimantan dari udara pada 18 Oktober 2026—momen ketika krisis asap masih membelit daerah dan kepemimpinan pusat maupun daerah menjadi sorotan publik.",
+      "caption": "Penampakan sebaran asap pekat kebakaran hutan Kalimantan dari udara pada 18 Oktober 2026â€”momen ketika krisis asap masih membelit daerah dan kepemimpinan pusat maupun daerah menjadi sorotan publik.",
       "catalogCode": "ARSIP-2026-10",
       "source": "Wikimedia Commons",
       "photographer": "Annidafattiya",
@@ -741,17 +741,17 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "year": 2026,
     "title": "Badak Jawa: Konservasi atau Keputusan Terburu-buru?",
     "questionMark": "Untuk menyelamatkan spesies yang tersisa kurang dari seratus individu, apakah pemindahan habitat solusi penyelamatan atau pertaruhan ekologis tanpa konsensus sains?",
-    "location": "Taman Nasional Ujung Kulon, Banten • Antalya (COP31) & DPR RI",
+    "location": "Taman Nasional Ujung Kulon, Banten â€¢ Antalya (COP31) & DPR RI",
     "themeTag": "Konservasi & Kebijakan Sains",
     "shortIntro": "Wacana pemindahan sebagian Badak Jawa dari Ujung Kulon yang dilontarkan di sela COP31 Antalya pada 12 November 2026 memicu protes ilmuwan dan pegiat lingkungan, hingga Kemenhut dan DPR memastikan konservasi tetap difokuskan di Ujung Kulon pada 8 Desember 2026.",
     "leadNarrative": [
       "Polemik konservasi satwa paling langka di Indonesia mencuat pada 12 November 2026, ketika Utusan Khusus Presiden Bidang Iklim dan Energi, Hashim Djojohadikusumo, melontarkan gagasan pemindahan (translokasi/relokasi) sebagian populasi Badak Jawa (Rhinoceros sondaicus) dari Taman Nasional Ujung Kulon (TNUK) untuk membentuk habitat kedua di sela-sela Konferensi Perubahan Iklim PBB (COP31) di Antalya, Turki.",
-      "Gagasan tersebut dilandasi kekhawatiran mitigasi bencana—mengingat seluruh populasi Badak Jawa yang diperkirakan tersisa sekitar 74–99 individu terkonsentrasi di satu habitat tunggal di Ujung Kulon yang rawan tsunami dan erupsi Gunung Anak Krakatau. Sempat beredar wacana lokasi alternatif seperti Taman Nasional Alas Purwo di Jawa Timur.",
-      "Namun rencana tersebut langsung menuai penolakan luas dari ilmuwan konservasi, organisasi lingkungan seperti WALHI, akademisi, hingga mahasiswa yang menilai translokasi satwa berstatus Critically Endangered sangat berisiko tanpa kajian daya dukung ekologis yang matang—bahkan berujung surat penolakan ke UNESCO. Merespons polemik ini, Menteri Kehutanan Raja Juli Antoni dalam Rapat Kerja bersama Komisi IV DPR RI pada 8 Desember 2026 akhirnya menegaskan Kemenhut tidak akan merekomendasikan pemindahan tanpa bukti saintifik kuat, dan memfokuskan penguatan habitat alami Ujung Kulon serta pembangunan biobank genetik bersama IPB."
+      "Gagasan tersebut dilandasi kekhawatiran mitigasi bencanaâ€”mengingat seluruh populasi Badak Jawa yang diperkirakan tersisa sekitar 74â€“99 individu terkonsentrasi di satu habitat tunggal di Ujung Kulon yang rawan tsunami dan erupsi Gunung Anak Krakatau. Sempat beredar wacana lokasi alternatif seperti Taman Nasional Alas Purwo di Jawa Timur.",
+      "Namun rencana tersebut langsung menuai penolakan luas dari ilmuwan konservasi, organisasi lingkungan seperti WALHI, akademisi, hingga mahasiswa yang menilai translokasi satwa berstatus Critically Endangered sangat berisiko tanpa kajian daya dukung ekologis yang matangâ€”bahkan berujung surat penolakan ke UNESCO. Merespons polemik ini, Menteri Kehutanan Raja Juli Antoni dalam Rapat Kerja bersama Komisi IV DPR RI pada 8 Desember 2026 akhirnya menegaskan Kemenhut tidak akan merekomendasikan pemindahan tanpa bukti saintifik kuat, dan memfokuskan penguatan habitat alami Ujung Kulon serta pembangunan biobank genetik bersama IPB."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ujung_Kulon_National_Park%2C_2014.jpg/800px-Ujung_Kulon_National_Park%2C_2014.jpg",
-      "caption": "Arsip kontekstual lanskap Taman Nasional Ujung Kulon, Pandeglang, Banten—satu-satunya habitat alami Badak Jawa (Rhinoceros sondaicus) di dunia yang menjadi pusat polemik relokasi pada November–Desember 2026.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ujung_Kulon_National_Park%2C_2014.jpg/1280px-Ujung_Kulon_National_Park%2C_2014.jpg",
+      "caption": "Arsip kontekstual lanskap Taman Nasional Ujung Kulon, Pandeglang, Bantenâ€”satu-satunya habitat alami Badak Jawa (Rhinoceros sondaicus) di dunia yang menjadi pusat polemik relokasi pada Novemberâ€“Desember 2026.",
       "catalogCode": "ARSIP-2026-11",
       "source": "Wikimedia Commons",
       "photographer": "Achmad Soerio Hutomo",
@@ -759,7 +759,7 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       "date": "17 Mei 2014",
       "license": "CC BY 2.0",
       "mediaStatus": "archival-context-open",
-      "transparencyNote": "Foto berlisensi CC BY 2.0 ini menampilkan lanskap asli Taman Nasional Ujung Kulon (2014) sebagai konteks ekologis habitat Badak Jawa dalam perdebatan kebijakan November–Desember 2026."
+      "transparencyNote": "Foto berlisensi CC BY 2.0 ini menampilkan lanskap asli Taman Nasional Ujung Kulon (2014) sebagai konteks ekologis habitat Badak Jawa dalam perdebatan kebijakan Novemberâ€“Desember 2026."
     },
     "quotes": [
       {
@@ -813,18 +813,18 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     "monthShort": "DES",
     "year": 2026,
     "title": "Rupiah Tertekan, Harapan Ikut Dipertaruhkan",
-    "questionMark": "Saat nilai tukar rupiah menutup tahun di kisaran Rp18.400–Rp18.500 per dolar AS, bagaimana menjaga kepercayaan pasar sekaligus harapan hidup warga biasa menuju 2027?",
-    "location": "Jakarta (Bank Indonesia & Pasar Keuangan) • Nasional",
+    "questionMark": "Saat nilai tukar rupiah menutup tahun di kisaran Rp18.400â€“Rp18.500 per dolar AS, bagaimana menjaga kepercayaan pasar sekaligus harapan hidup warga biasa menuju 2027?",
+    "location": "Jakarta (Bank Indonesia & Pasar Keuangan) â€¢ Nasional",
     "themeTag": "Moneter, Rupiah & Harapan 2027",
-    "shortIntro": "Menutup 2026, nilai tukar rupiah bergerak tertekan di kisaran Rp18.400–Rp18.500 per dolar AS akibat tekanan suku bunga global dan kekhawatiran defisit fiskal, meski pertumbuhan Q3 tercatat 5,47%—meninggalkan tanda tanya besar menuju 2027.",
+    "shortIntro": "Menutup 2026, nilai tukar rupiah bergerak tertekan di kisaran Rp18.400â€“Rp18.500 per dolar AS akibat tekanan suku bunga global dan kekhawatiran defisit fiskal, meski pertumbuhan Q3 tercatat 5,47%â€”meninggalkan tanda tanya besar menuju 2027.",
     "leadNarrative": [
       "Desember 2026 menutup tahun penuh gejolak dengan tekanan berat pada mata uang nasional. Sepanjang kuartal keempat, nilai tukar rupiah menghadapi depresiasi signifikan hingga bergerak di kisaran Rp18.400 sampai Rp18.500 per dolar AS menjelang akhir Desember 2026, menjadikannya salah satu mata uang paling tertekan di kawasan Asia.",
       "Tekanan tersebut merupakan pertemuan dua arus besar: faktor eksternal berupa kebijakan suku bunga tinggi global (The Fed) serta ketidakpastian geopolitik, dan sentimen domestik menyangkut kekhawatiran pasar terhadap disiplin fiskal serta potensi pelebaran defisit APBN. Di kalangan masyarakat dan pelaku usaha, pelemahan rupiah turut mendorong lonjakan minat pada instrumen tabungan dan deposito valuta asing sebagai langkah lindung nilai.",
       "Di sisi lain, indikator makro resmi tetap menunjukkan daya tahan tertentu: Kementerian Keuangan melaporkan ekonomi Kuartal III 2026 tumbuh 5,47% (YoY) dan Bank Indonesia mencatat uang beredar luas (M2) November 2026 tumbuh 8,5% (YoY) ditopang kredit perbankan, sembari terus mengoptimalkan bauran kebijakan moneter dan BI-Rate. Jurang antara angka pertumbuhan makro di atas kertas dan rasa cemas warga menghadapi pelemahan rupiah menjadi penutup refleksi 2026 sekaligus gerbang menuju Dinding Opini Publik."
     ],
     "photo": {
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jakarta_Indonesia_Museum-Bank-Indonesia-02.jpg/800px-Jakarta_Indonesia_Museum-Bank-Indonesia-02.jpg",
-      "caption": "Arsip kontekstual kompleks bersejarah Bank Indonesia di Jakarta. Menutup Desember 2026, stabilisasi nilai tukar rupiah di kisaran Rp18.400–Rp18.500/USD menjadi ujian utama bauran kebijakan moneter dan kepercayaan fiskal.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jakarta_Indonesia_Museum-Bank-Indonesia-02.jpg/1280px-Jakarta_Indonesia_Museum-Bank-Indonesia-02.jpg",
+      "caption": "Arsip kontekstual kompleks bersejarah Bank Indonesia di Jakarta. Menutup Desember 2026, stabilisasi nilai tukar rupiah di kisaran Rp18.400â€“Rp18.500/USD menjadi ujian utama bauran kebijakan moneter dan kepercayaan fiskal.",
       "catalogCode": "ARSIP-2026-12",
       "source": "Wikimedia Commons",
       "photographer": "CEphoto, Uwe Aranas",
@@ -836,7 +836,7 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
     },
     "quotes": [
       {
-        "text": "Bank Indonesia menegaskan terus mengoptimalkan bauran kebijakan moneter—termasuk penyesuaian BI-Rate dan intervensi stabilisasi—untuk menjaga stabilitas nilai tukar rupiah serta mengendalikan inflasi di tengah ketidakpastian global.",
+        "text": "Bank Indonesia menegaskan terus mengoptimalkan bauran kebijakan moneterâ€”termasuk penyesuaian BI-Rate dan intervensi stabilisasiâ€”untuk menjaga stabilitas nilai tukar rupiah serta mengendalikan inflasi di tengah ketidakpastian global.",
         "speaker": "Ringkasan Sikap Kebijakan Bank Indonesia",
         "role": "Rapat Dewan Gubernur Bank Indonesia",
         "date": "Desember 2026",
@@ -858,7 +858,7 @@ export const DOCUMENTARY_EVENTS: DocumentaryEvent[] = [
       {
         "title": "Siaran Pers Bauran Kebijakan Moneter & Perkembangan Uang Beredar M2",
         "publisher": "Bank Indonesia",
-        "date": "November–Desember 2026",
+        "date": "Novemberâ€“Desember 2026",
         "url": "https://www.bi.go.id/",
         "type": "Dokumen Resmi"
       },
