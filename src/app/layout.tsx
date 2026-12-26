@@ -1,0 +1,67 @@
+import type { Metadata } from "next";
+import {
+  Playfair_Display,
+  Oswald,
+  Inter,
+  UnifrakturMaguntia,
+} from "next/font/google";
+import "./globals.css";
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  style: ["normal", "italic"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const oswald = Oswald({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-oswald",
+  display: "swap",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const blackletter = UnifrakturMaguntia({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-blackletter",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "Dinding Opini Kastrat — Indonesia 2026 | 12 Bulan. 12 Tanda Tanya.",
+  description:
+    "Arsip dokumenter interaktif monokrom dan dinding opini tentang 12 peristiwa besar Indonesia sepanjang 2026.",
+  openGraph: {
+    title: "DINDING OPINI KASTRAT — INDONESIA 2026",
+    description:
+      "12 BULAN. 12 TANDA TANYA. Jelajahi linimasa interaktif 2026 dan tuliskan opini Anda secara bebas.",
+    type: "website",
+    locale: "id_ID",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="id"
+      className={`${playfair.variable} ${oswald.variable} ${inter.variable} ${blackletter.variable}`}
+    >
+      <body className="min-h-screen bg-[#0A0A0A] text-white antialiased selection:bg-white selection:text-black">
+        {children}
+      </body>
+    </html>
+  );
+}

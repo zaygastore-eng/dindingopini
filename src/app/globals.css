@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --bg-black: #0a0a0a;
+  --bg-surface: #121212;
+  --bg-elevated: #1a1a1a;
+  --ink-white: #ffffff;
+  --ink-light: #e5e5e5;
+  --ink-muted: #9a9a9a;
+  --hairline: rgba(255, 255, 255, 0.14);
+  --hairline-strong: rgba(255, 255, 255, 0.3);
+}
+
+@theme inline {
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-oswald), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-black);
+  color: var(--ink-white);
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--ink-white);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #ffffff;
+  color: #0a0a0a;
+}
+
+.font-editorial {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.font-condensed {
+  font-family: var(--font-oswald), "Arial Narrow", sans-serif;
+}
+
+.font-old-english {
+  font-family: "Old English Text MT", var(--font-blackletter), "UnifrakturMaguntia", Georgia, serif;
+}
+
+/* Monochrome editorial film look for all documentary photos */
+.photo-bw {
+  filter: grayscale(100%) contrast(1.12) brightness(0.95);
+}
+
+/* Subtle dark photographic grid for timeline canvas */
+.timeline-grid-bg {
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 1px
+  );
+  background-size: 140px 100%;
+}
+
+/* Custom minimal monochrome scrollbar */
+.timeline-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+
+.timeline-scroll::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+
+.timeline-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.timeline-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* Prevent text selection during horizontal drag */
+.dragging-timeline {
+  cursor: grabbing !important;
+  user-select: none !important;
+}
+
+.dragging-timeline * {
+  user-select: none !important;
+}
+
+/* Archival viewfinder crosshairs for documentary image placeholder */
+.plate-crosshair {
+  background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.05) 1px,
+      transparent 1px
+    );
+  background-size: 48px 48px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 1.5px solid #ffffff;
+  outline-offset: 2px;
+}
