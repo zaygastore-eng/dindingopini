@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
 import fs from "node:fs/promises";
-import os from "node:os";
 import path from "node:path";
 import {
   generateOwnerToken,
@@ -30,19 +29,32 @@ interface StoredOpinionEntry extends PublicOpinionEntry {
 
 const LOCAL_DATA_DIR = path.join(process.cwd(), "data");
 const LOCAL_DATA_FILE = path.join(LOCAL_DATA_DIR, "opinions.json");
-const TMP_DATA_DIR = path.join(os.tmpdir(), "dinding-opini-kastrat");
-const TMP_DATA_FILE = path.join(TMP_DATA_DIR, "opinions.json");
-const REDIS_KEY = "dinding_opini_kastrat_entries_v1";
+const SUPABASE_TABLE = "opinion_store";
 
-function getRedisConfig(): { url: string; token: string } | null {
-  const url =
-    process.env.KV_REST_API_URL?.trim() ||
-    process.env.UPSTASH_REDIS_REST_URL?.trim();
-  const token =
-    process.env.KV_REST_API_TOKEN?.trim() ||
-    process.env.UPSTASH_REDIS_REST_TOKEN?.trim();
-  if (url && token) return { url: url.replace(/\/+$/, ""), token };
+function getSupabaseConfig(): { url: string; key: string } | null {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim();
+  const key = process.env.SUPABASE_SECRET_KEY?.trim();
+  if (url && key) return { url: url.replace(/\/+$/, ""), key };
   return null;
+}
+
+async function supabaseRequest<T>(pathName: string, init?: RequestInit): Promise<T> {
+  const config = getSupabaseConfig();
+  if (!config) {
+    throw new Error("Supabase server credentials are not configured.");
+  }
+  const response = await fetch(`${config.url}/rest/v1/${pathName}`, {
+    ...init,
+    headers: {
+      apikey: config.key,
+      "Content-Type": "application/json",
+      ...init?.headers,
+    },
+    cache: "no-store",
+  });
+  if (!response.ok) throw new Error(`Supabase request failed: ${response.status}`);
+  if (response.status === 204) return undefined as T;
+  return response.json() as Promise<T>;
 }
 
 function toPublicEntry(entry: StoredOpinionEntry): PublicOpinionEntry {
@@ -51,79 +63,52 @@ function toPublicEntry(entry: StoredOpinionEntry): PublicOpinionEntry {
   return publicFields;
 }
 
-async function readOpinionsFromFile(
-  filePath: string
-): Promise<StoredOpinionEntry[] | null> {
+async function readOpinionsFromFile(filePath: string): Promise<StoredOpinionEntry[]> {
   try {
     const raw = await fs.readFile(filePath, "utf-8");
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return null;
+    if (!Array.isArray(parsed)) throw new Error("Data opini lokal tidak valid.");
+    return parsed;
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw error;
   }
 }
 
 async function readOpinions(): Promise<StoredOpinionEntry[]> {
-  // 1. Permanent cloud storage via Upstash / Vercel KV REST API if configured
-  const redis = getRedisConfig();
-  if (redis) {
-    try {
-      const res = await fetch(`${redis.url}/get/${REDIS_KEY}`, {
-        headers: { Authorization: `Bearer ${redis.token}` },
-        cache: "no-store",
-      });
-      if (res.ok) {
-        const data = await res.json();
-        if (typeof data?.result === "string") {
-          const parsed = JSON.parse(data.result);
-          if (Array.isArray(parsed)) return parsed;
-        }
-        return [];
-      }
-    } catch {
-      // Fall through to file storage if transient error
-    }
+  if (getSupabaseConfig()) {
+    const rows = await supabaseRequest<Array<{ opinions: StoredOpinionEntry[] }>>(
+      `${SUPABASE_TABLE}?id=eq.true&select=opinions&limit=1`
+    );
+    return rows[0]?.opinions ?? [];
   }
 
-  // 2. Local project data folder (localhost / VPS) or /tmp fallback (Vercel serverless)
-  const tmpData = await readOpinionsFromFile(TMP_DATA_FILE);
-  if (process.env.VERCEL === "1" && tmpData !== null) {
-    return tmpData;
+  if (process.env.VERCEL === "1") {
+    throw new Error("Persistent Supabase storage is not configured.");
   }
-
-  const localData = await readOpinionsFromFile(LOCAL_DATA_FILE);
-  if (localData !== null) return localData;
-
-  return tmpData ?? [];
+  return readOpinionsFromFile(LOCAL_DATA_FILE);
 }
 
 async function writeOpinions(entries: StoredOpinionEntry[]): Promise<void> {
-  // 1. Permanent cloud storage via Upstash / Vercel KV REST API if configured
-  const redis = getRedisConfig();
-  if (redis) {
-    const res = await fetch(`${redis.url}/set/${REDIS_KEY}`, {
+  if (getSupabaseConfig()) {
+    await supabaseRequest(`${SUPABASE_TABLE}?on_conflict=id`, {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${redis.token}`,
-        "Content-Type": "application/json",
+        Prefer: "resolution=merge-duplicates,return=minimal",
       },
-      body: JSON.stringify(JSON.stringify(entries)),
+      body: JSON.stringify({ id: true, opinions: entries }),
     });
-    if (!res.ok) {
-      throw new Error(`Redis write failed: ${res.status}`);
-    }
     return;
   }
 
-  // 2. Try local project data folder first; if read-only (e.g. Vercel), fall back to /tmp
-  const serialized = JSON.stringify(entries, null, 2);
-  try {
-    await fs.mkdir(LOCAL_DATA_DIR, { recursive: true });
-    await fs.writeFile(LOCAL_DATA_FILE, serialized, "utf-8");
-  } catch {
-    await fs.mkdir(TMP_DATA_DIR, { recursive: true });
-    await fs.writeFile(TMP_DATA_FILE, serialized, "utf-8");
+  if (process.env.VERCEL === "1") {
+    throw new Error("Persistent Supabase storage is not configured.");
   }
+
+  // Local development and a persistent VPS can use the project data folder.
+  const serialized = JSON.stringify(entries, null, 2);
+  await fs.mkdir(LOCAL_DATA_DIR, { recursive: true });
+  await fs.writeFile(LOCAL_DATA_FILE, serialized, "utf-8");
 }
 
 function canModifyEntry(
@@ -143,8 +128,15 @@ function canModifyEntry(
 }
 
 export async function GET() {
-  const entries = await readOpinions();
-  return NextResponse.json({ opinions: entries.map(toPublicEntry) });
+  try {
+    const entries = await readOpinions();
+    return NextResponse.json({ opinions: entries.map(toPublicEntry) });
+  } catch {
+    return NextResponse.json(
+      { error: "Penyimpanan opini belum tersedia. Admin perlu mengatur kredensial Supabase." },
+      { status: 503 }
+    );
+  }
 }
 
 export async function POST(request: Request) {

@@ -100,14 +100,21 @@ export function PublicOpinionSection() {
   const fetchOpinions = useCallback(async () => {
     try {
       const res = await fetch("/api/opinions", { cache: "no-store" });
-      if (!res.ok) throw new Error("Gagal memuat opini");
       const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || "Gagal memuat opini.");
+      }
       const list: PublicOpinionEntry[] = Array.isArray(data.opinions)
         ? [...data.opinions].reverse()
         : [];
       setOpinions(list);
-    } catch {
+    } catch (error) {
       setOpinions([]);
+      setErrorMsg(
+        error instanceof Error
+          ? error.message
+          : "Gagal memuat opini. Coba muat ulang halaman."
+      );
     } finally {
       setLoading(false);
     }
