@@ -32,8 +32,13 @@ const LOCAL_DATA_FILE = path.join(LOCAL_DATA_DIR, "opinions.json");
 const SUPABASE_TABLE = "opinion_store";
 
 function getSupabaseConfig(): { url: string; key: string } | null {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL?.trim();
-  const key = process.env.SUPABASE_SECRET_KEY?.trim();
+  const url =
+    process.env.NEXT_PUBLIC_SUPABASE_URL?.trim() ||
+    process.env.SUPABASE_URL?.trim();
+  const key =
+    process.env.SUPABASE_SECRET_KEY?.trim() ||
+    process.env.SUPABASE_SERVICE_ROLE_KEY?.trim() ||
+    process.env.SUPABASE_SERVICE_KEY?.trim();
   if (url && key) return { url: url.replace(/\/+$/, ""), key };
   return null;
 }
@@ -52,9 +57,12 @@ async function supabaseRequest<T>(pathName: string, init?: RequestInit): Promise
     },
     cache: "no-store",
   });
-  if (!response.ok) throw new Error(`Supabase request failed: ${response.status}`);
-  if (response.status === 204) return undefined as T;
-  return response.json() as Promise<T>;
+  if (!response.ok) {
+    throw new Error(`Supabase request failed: ${response.status}`);
+  }
+  const body = await response.text();
+  if (!body) return undefined as T;
+  return JSON.parse(body) as T;
 }
 
 function toPublicEntry(entry: StoredOpinionEntry): PublicOpinionEntry {
